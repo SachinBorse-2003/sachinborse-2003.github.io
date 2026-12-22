@@ -646,7 +646,9 @@ function show(){button.textContent=playing?"Pause":"Play";button.setAttribute("a
 function rest(){for(const it of items)if(it.still){it.t=it.still;it.dirty=true}}
 if(!playing)rest();show();
 for(const it of items){size(it);seen.observe(it.cv);fit.observe(it.cv)}
-button.onclick=()=>{playing=!playing;last=performance.now();show();for(const it of items)it.dirty=true;wake()};
+button.onclick=()=>{playing=!playing;last=performance.now();show();for(const it of items){it.dirty=true;
+  // a scene that isn't on screen when you pause waits on its finished picture, not an empty one
+  if(!playing&&it.S){const b=it.cv.getBoundingClientRect();if(b.top>innerHeight-40||b.bottom<40)it.t=it.still}}wake()};
 calm.addEventListener&&calm.addEventListener("change",()=>{playing=!calm.matches;if(!playing)rest();show();for(const it of items)it.dirty=true;wake()});
 addEventListener("scroll",wake,{passive:true});
 document.addEventListener("visibilitychange",()=>{last=performance.now();wake()});
