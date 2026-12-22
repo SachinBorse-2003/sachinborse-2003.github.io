@@ -8,8 +8,7 @@
 <meta name="description" content="Sachin Borse, M.Tech cybersecurity student at KIIT. Tools that check what a system exposes, shown in motion.">
 <meta property="og:title" content="Sachin Borse"><meta property="og:type" content="website">
 <meta property="og:description" content="M.Tech cybersecurity student at KIIT. Tools that check what a system exposes, shown in motion. Six flags are hidden on the page.">
-<link rel="canonical" href="https://sachinborse-2003.github.io/"><meta property="og:url" content="https://sachinborse-2003.github.io/"><meta property="og:image" content="https://sachinborse-2003.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#17121f">
+<link rel="canonical" href="https://sachinborse-2003.github.io/"><meta property="og:url" content="https://sachinborse-2003.github.io/"><meta property="og:image" content="https://sachinborse-2003.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#17121f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2317121f'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ffd62e' stroke='%23ff5b50' stroke-width='5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Unbounded:wght@400..900&display=swap">
@@ -70,6 +69,30 @@ footer{padding:0 var(--pad) 32px;font-size:15px}
  h1{font-size:17px}.top{height:56px}
  #hero{height:calc(100vh - 120px);height:calc(100svh - 120px)}
 }
+/* phones and upright tablets: their own arrangement, not a narrow desktop */
+@media (max-width:899px){
+ #hero{height:calc(100vh - 52px);height:calc(100svh - 52px)}
+ .under{height:76px;margin-top:-76px;position:relative;pointer-events:none;padding-inline:16px}
+ .under span{background:var(--ink);border-radius:99px;padding:11px 16px;line-height:22px;font-size:15px}
+ .under button{pointer-events:auto}
+ h2{font-size:clamp(36px,11.8vw,84px)}
+ .say{font-size:clamp(28px,8.7vw,62px)}
+ .lead{padding-block:56px 60px}
+ section{padding-block:44px 60px}
+ .two,.split,.blue{display:grid;gap:20px}
+ .two>.txt,.blue>.split,.blue>.split>.txt:first-child{display:contents}
+ .two h2,.blue h2{order:-2;margin:0;position:relative;z-index:1}
+ .two .art,.blue .wide{order:-1}
+ .art{margin-bottom:10px}
+ .blue .wide{margin-bottom:14px}
+ .blue h3{margin-top:14px}
+ .half.split{gap:26px}
+ .contact{padding-block:40px 48px}
+ .door.end{height:clamp(220px,40vh,420px);height:clamp(220px,40svh,420px)}
+}
+@media (max-width:359px){h1{font-size:13px}.top nav{gap:10px;font-size:14px}.under span{font-size:14px;padding-inline:13px;white-space:nowrap}}
+/* a phone held sideways */
+@media (max-width:899px) and (max-height:480px){#hero{min-height:230px}.under{height:60px;margin-top:-60px}}
 .stop{appearance:none;-webkit-appearance:none;border:0;padding:0;margin:0;min-height:0;font:inherit;display:inline-block;position:relative;vertical-align:baseline;width:.21em;height:.21em;border-radius:50%;background:currentColor;margin-left:.05em;cursor:text}
 .stop::after{content:"";position:absolute;inset:-16px}.stop:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .stop.gone{visibility:hidden}
@@ -114,7 +137,7 @@ footer{display:grid;gap:30px;font-size:15px}.found{display:grid;gap:14px;border-
 <section class="blue">
  <canvas class="wide" data-piece="queue" role="img" aria-label="Seven balls land on a staircase in the order they were found, then hop into a new order. The ones already used in attacks go to the top step, then the likeliest to be used, then the most severe."></canvas>
  <div class="split"><div class="txt"><h2>VulnInspect</h2>
- <p>A command-line tool in Python. It scans a target with Nmap, matches what it finds to known weaknesses, and puts the most urgent ones first in an HTML report.</p>
+ <p>A command-line tool in Python. It scans a target with Nmap and lists the known weaknesses in each service it finds, most urgent first, with a suggested fix.</p>
  <a class="go" href="https://github.com/SachinBorse-2003/VulnInspect" target="_blank" rel="noopener">See the code on GitHub</a></div>
  <div class="txt"><h3>How it sorts them</h3>
  <ul class="key"><li><i class="hot"></i><span>Coral goes first: it's already used in real attacks (CISA KEV)</span></li><li><i class="hop"></i><span>Then the bounciest: more likely to be used soon (EPSS)</span></li><li><i class="big"></i><span>Then the biggest: a higher severity score (CVSS)</span></li></ul>
@@ -134,6 +157,7 @@ footer{display:grid;gap:30px;font-size:15px}.found{display:grid;gap:14px;border-
 <section class="milk" id="work">
  <div class="half split"><h2>Work</h2><dl>
   <div><dt>CodeWorld</dt><dd>Full stack intern, July 2023 to May 2024. Worked on DoodhERP, a mobile app for milk vendors' accounts.</dd></div>
+  <div><dt>IPPIN</dt><dd>Online store for a friend's limited T-shirt brand, built with Next.js. <a href="https://www.ippin.in/" target="_blank" rel="noopener">ippin.in</a></dd></div>
   <div><dt>Transcom General Trading</dt><dd>Company website and logo.</dd></div>
   <div><dt>SportsEXE</dt><dd>A football jersey shop, built with Next.js and Firebase.</dd></div></dl></div>
  <div class="half split"><h2>Study</h2><dl>
@@ -143,7 +167,7 @@ footer{display:grid;gap:30px;font-size:15px}.found{display:grid;gap:14px;border-
   <div><dt>Practising now</dt><dd>PortSwigger's web security labs and TryHackMe</dd></div></dl></div>
 </section>
 
-<canvas class="door" data-from="#fff4e3" data-to="#17121f" data-paint="#ff5b50,#ffd62e,#6155ff" aria-hidden="true"></canvas>
+<canvas class="door end" data-from="#fff4e3" data-to="#17121f" data-paint="#ff5b50,#ffd62e,#6155ff" aria-hidden="true"></canvas>
 <section class="contact" id="contact"><h2>Contact</h2>
  <p><a href="https://github.com/SachinBorse-2003" target="_blank" rel="noopener">github.com/SachinBorse-2003</a></p>
  <p><a href="https://www.linkedin.com/in/sachin-borse-50a762221/" target="_blank" rel="noopener">linkedin.com/in/sachin-borse-50a762221</a></p></section>
@@ -182,6 +206,8 @@ function glyph(c,ch,x,y,w,h,t){
   else if(ch==="G"){run(V,x1,hi(V)-t*.12,x1,y0,x0,y0,x0,y1,x1,y1,x1,m+t*.35);c.moveTo(x1+t/2,m+t*.35);c.lineTo(cx-t*.1,m+t*.35)}
   else if(ch==="B"){c.moveTo(x0,y);c.lineTo(x0,b);run(q,x0,y0,x1,y0,x1,m,x0,m);run(q,x0,m,x1,m,x1,y1,x0,y1)}
   else if(ch==="R"){c.moveTo(x0,y);c.lineTo(x0,b);run(q,x0,y0,x1,y0,x1,m,x0,m);run(q,x0,m,x1,m,x1,b)}
+  else if(ch==="K"&&w>h*1.1){ // the wide K has straight arms, or it reads as an H
+    c.moveTo(x0,y);c.lineTo(x0,b);const k=t*1.35,j=x+t*.8;c.lineWidth=t;c.stroke();c.fillStyle=c.strokeStyle;c.beginPath();c.moveTo(x+w-k,y);c.lineTo(x+w,y);c.lineTo(j+k*1.15,m);c.lineTo(x+w,b);c.lineTo(x+w-k,b);c.lineTo(j,m+t*.1);c.lineTo(j,m-t*.1);c.closePath();c.fill();return}
   else if(ch==="K"){c.moveTo(x0,y);c.lineTo(x0,b);run(q,x1,y,x1,m,x0,m);run(q,x0,m,x1,m,x1,b)}
   else if(ch==="E"){c.moveTo(x+w,y0);c.lineTo(x0,y0);c.lineTo(x0,y1);c.lineTo(x+w,y1);c.moveTo(x0,m);c.lineTo(x+w*.88,m)}
   else if(ch==="T"){c.moveTo(x,y0);c.lineTo(x+w,y0);c.moveTo(cx,y);c.lineTo(cx,b)}
@@ -191,18 +217,31 @@ function glyph(c,ch,x,y,w,h,t){
 const PINK="#ff5fa8";
 const ROOMS=[
   // main: the paint each letter mostly gets, so every letter reads as one shape. echo: the colours that ring out from the finished word
-  {words:["SACHIN","BORSE"],hole:7,bg:INK,paint:[SUN,CORAL,MILK,BLUE],main:[SUN,CORAL,MILK,BLUE,SUN,CORAL,MILK,BLUE,CORAL,SUN,MILK],slab:"#3d3350",T:14.4,start:.8,end:6.5,tb:8.8,extra:.8,
+  {words:["SACHIN","BORSE"],ease:.45,tall:["SAC","HIN","BOR","SE"],hole:7,bg:INK,paint:[SUN,CORAL,MILK,BLUE],main:[SUN,CORAL,MILK,BLUE,SUN,CORAL,MILK,BLUE,CORAL,SUN,MILK],slab:"#3d3350",T:14.4,start:.8,end:6.5,tb:8.8,extra:.8,
    ring:["#3d1a72","#4b1f86","#5a2496","#6a2aa6"],echo:["#17121f","#2a1650","#4b1f86","#8a2391","#c92f7d","#8a2391","#4b1f86","#2a1650"]},
-  {words:["LOOK","AGAIN"],hole:2,bg:SUN,paint:[INK,CORAL,BLUE],main:[INK,CORAL,BLUE,INK,CORAL,INK,BLUE,INK,CORAL],slab:"#c99a00",T:13,start:.55,end:5.7,tb:7.5,small:.78,extra:.5,
+  {words:["LOOK","AGAIN"],ease:.45,tall:["LO","OK","AG","AIN"],hole:2,bg:SUN,paint:[INK,CORAL,BLUE],main:[INK,CORAL,BLUE,INK,CORAL,INK,BLUE,INK,CORAL],slab:"#c99a00",T:13,start:.55,end:5.7,tb:7.5,small:.78,extra:.5,
    ring:["#ffc7a8","#ffb3c1","#ffc7a8","#ffd08a"],echo:["#ffd62e","#ffbd33","#ff9d45","#ff8069","#ff7a9c","#ff8069","#ff9d45","#ffbd33"]},
   // only for people who found everything
-  {words:["ROOT","ACCESS"],hole:1,bg:PINK,paint:[SUN,INK,MILK,BLUE],main:[SUN,INK,MILK,BLUE,INK,MILK,SUN,INK,MILK,SUN],slab:"#a82f6d",T:13,start:.4,end:4.6,tb:7.4,extra:.5,
+  {words:["ROOT","ACCESS"],ease:1.3,tall:["RO","OT","ACC","ESS"],hole:1,bg:PINK,paint:[SUN,INK,MILK,BLUE],main:[SUN,INK,MILK,BLUE,INK,MILK,SUN,INK,MILK,SUN],slab:"#a82f6d",T:13,start:.4,end:4.6,tb:7.4,extra:.5,
    ring:["#c98bff","#ff8f6b","#d987ee","#f07ad0"],echo:["#ff5fa8","#e24fb8","#b745cc","#8447dc","#5a55e6","#8447dc","#b745cc","#e24fb8"]}];
 function Hero(makeCanvas){
   let W=0,H=0,D=1,rooms=[],paint,slab,scratch,pc,sc,xc,cur=-1,baked=0,mine=[];
-  const Z0=-.74,FLY=.62;
+  const FLY=.62;let Z0=-.74; // how close to you a ball starts
+  // upright screens get their own arrangement: four short rows of wide letters, so nothing is squeezed thin
+  function stack(R){
+    const mx=Math.max(16,W*.045),gx=Math.max(7,W*.02),gap=gx*1.15,mid=gap*1.9,top=Math.max(18,H*.035),bot=Math.max(top,api.foot),n=R.tall.length,half=R.words[0].length;
+    const lh=Math.min((H-top-bot-gap*(n-2)-mid)/n,(W-2*mx)*.46),t=Math.min(lh*.235,(W-2*mx)*.092),L=[];
+    let y=top+(H-top-bot-(lh*n+gap*(n-2)+mid))/2,seen=0;
+    for(const s of R.tall){
+      const k=[...s].filter(c=>c==="I").length,m=s.length-k,w=Math.min((W-2*mx-gx*(s.length-1)-k*t)/m,lh*1.75);
+      let x=(W-(w*m+k*t+gx*(s.length-1)))/2;
+      for(const ch of s){const ww=ch==="I"?t:w;L.push({ch,x,y,w:ww,h:lh,t});x+=ww+gx}
+      seen+=s.length;y+=lh+(seen===half?mid:gap)}
+    return L;
+  }
   function layout(R){
-    const mx=Math.max(14,W*.045),top=H*.075,bot=H*.075,gapY=H*.045,lh=(H-top-bot-gapY)/2,L=[];
+    if(H>W*1.05)return stack(R);
+    const mx=Math.max(14,W*.045),top=H*.075,bot=Math.max(top,api.foot),gapY=H*.045,lh=(H-top-bot-gapY)/2,L=[];
     // stroke weight: as heavy as the tighter line allows, and the same on both lines
     const need=R.words.map(s=>[...s].reduce((a,c)=>a+(c==="I"?.36:1),0));
     const gx=Math.max(6,W*.016);
@@ -212,18 +251,18 @@ function Hero(makeCanvas){
     R.words.forEach((s,i)=>{
       const n=[...s].filter(c=>c!=="I").length,k=s.length-n,w=wd[i];
       let x=(W-(w*n+k*t+gx*(s.length-1)))/2;
-      const hh=Math.min(lh,Math.min(...wd)*4.1),y=(H-2*hh-gapY)/2+i*(hh+gapY);
+      const hh=Math.min(lh,Math.min(...wd)*4.1),y=(H-(bot-top)-2*hh-gapY)/2+i*(hh+gapY);
       for(const ch of s){const ww=ch==="I"?t:w;L.push({ch,x,y,w:ww,h:hh,t});x+=ww+gx}
     });
     return L;
   }
   function build(w,h,d){
-    W=w;H=h;D=d;cur=-1;mine=[];
+    W=w;H=h;D=d;cur=-1;mine=[];Z0=h>w*1.05?-.64:-.74;
     const mk=()=>{const c=makeCanvas(Math.ceil(W*D),Math.ceil(H*D));const x=c.getContext("2d");x.setTransform(D,0,0,D,0,0);return[c,x]};
     [paint,pc]=mk();[slab,xc]=mk();
     const S=Math.ceil(Math.min(W,H)*.5*D);scratch=makeCanvas(S,S);sc=scratch.getContext("2d");
     rooms=api.seq.map((id,ri)=>{const R=ROOMS[id],nextBg=ROOMS[api.seq[(ri+1)%api.seq.length]].bg;
-      const L=layout(R),O=L[R.hole],t=O.t,rand=rng(77+id*13);
+      const L=layout(R),up=H>W*1.05,end=R.end+(up?R.ease:0),O=L[R.hole],t=O.t,rand=rng(77+id*13);
       const[mask,mc]=mk();mc.strokeStyle="#000";
       L.forEach((g,i)=>{if(i!==R.hole)glyph(mc,g.ch,g.x,g.y,g.w,g.h,g.t)});
       // coarse map of where the letters are, O included
@@ -254,11 +293,11 @@ function Hero(makeCanvas){
         throws.splice(3+rand()*(throws.length-3)|0,0,{x,y,c:R.paint[rand()*R.paint.length|0],hit:0});i++}
       const n=throws.length,lead=[0,1.05*R.extra,1.85*R.extra];
       throws.forEach((b,i)=>{
-        b.t=i<3?R.start+lead[i]:mix(R.start+2.35*R.extra,R.end,Math.pow((i-3)/(n-4),.8));
+        b.t=i<3?R.start+lead[i]:mix(R.start+2.35*R.extra,end,Math.pow((i-3)/(n-4),up?1:.8));
         b.sx=(rand()-.5)*W*.34;b.sy=H*(.17+rand()*.05);b.vx=(rand()-.5)*W*.32;b.seed=rand()*1e4|0;b.lob=.05+rand()*.07});
       throws.sort((a,b)=>a.t-b.t);
       const cw=O.w-2*t;
-      return{R,L,O,t,mask,at,throws,oc:[O.x+O.w/2,O.y+O.h/2],cw,ball:Math.max(t*.4,big*.27)*(R.small||1),last:Math.min(t*.42,cw*.37),bg:R.bg,next:nextBg,tb:R.tb,df:far(L)};
+      return{R,L,O,t,end,mask,at,throws,oc:[O.x+O.w/2,O.y+O.h/2],cw,ball:up?t*.38:Math.max(t*.4,big*.27)*(R.small||1),last:Math.min(t*.42,cw*.37),bg:R.bg,next:nextBg,tb:R.tb,df:far(L)};
     });
   }
   // how far every point is from the word, on a coarse grid (exact two-pass transform)
@@ -298,7 +337,7 @@ function Hero(makeCanvas){
   // gl: leave the background, the echoes and the tunnel to the shader and draw only the solid things
   function draw(ctx,time,gl){
     if(!rooms.length)return null;
-    const[t,ri]=where(time),rm=rooms[ri],R=rm.R,th=rm.throws,r0=rm.ball,GROW=.24,land=rm.tb+.95,G=api.grav;
+    const[t,ri]=where(time),rm=rooms[ri],R=rm.R,END=rm.end,th=rm.throws,r0=rm.ball,GROW=.24,land=rm.tb+.95,G=api.grav;
     if(cur!==ri||(baked&&th[baked-1]&&th[baked-1].t+GROW>t)){reset();if(cur!==ri)mine=[];cur=ri}
     const mineNow=mine.filter(b=>b.room===ri);
     while(baked<th.length&&th[baked].t+GROW<=t){const b=th[baked++];if(b.hit){stamp(pc,rm,b.x,b.y,b.r,b.c,b.g);stamp(xc,rm,b.x,b.y,b.r,R.slab,b.g)}}
@@ -306,7 +345,7 @@ function Hero(makeCanvas){
     const lucky=mineNow.find(b=>b.thru&&b.t<=t);if(lucky){mine=[];if(t<land&&api.onHole)api.onHole(time+land-t)}
     // camera
     const z0=land+.12,zp=clamp((t-z0)/2.5),e=smooth(zp),full=1.12*Math.max(W/rm.cw,H/(rm.O.h-2*rm.t))*1.05,s=Math.pow(full,e);
-    const pop=t>R.end+.28?Math.pow(Math.sin(clamp((t-R.end-.28)/.5)*Math.PI),2)*.035:0,sway=.9*Math.sin(t*.95+.4)*(1-.75*api.hold)+api.lean*api.hold,dk=rm.t*.36,dx=dk*Math.sin(sway),dy=dk*Math.cos(sway);
+    const pop=t>END+.28?Math.pow(Math.sin(clamp((t-END-.28)/.5)*Math.PI),2)*.035:0,sway=.9*Math.sin(t*.95+.4)*(1-.75*api.hold)+api.lean*api.hold,dk=rm.t*.36,dx=dk*Math.sin(sway),dy=dk*Math.cos(sway);
     if(gl){ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore()}else{ctx.fillStyle=R.bg;ctx.fillRect(0,0,W,H)}
     ctx.save();
     const fx=mix(rm.oc[0],W/2,clamp(e*1.6)),fy=mix(rm.oc[1],H/2,clamp(e*1.6));
@@ -356,10 +395,10 @@ function Hero(makeCanvas){
     const rip=[];for(let i=th.length-1;i>=0&&rip.length<6;i--){const a=t-th[i].t;if(th[i].hit&&a>0&&a<1.5)rip.push([th[i].x,th[i].y,a,Math.min(W,H)*.012])}
     for(const b of mineNow){const a=t-b.t;if(a>0&&a<1.5&&rip.length<7)rip.push([b.x,b.y,a,Math.min(W,H)*.02])}
     if(through>0&&through<1.6)rip.unshift([rm.oc[0],rm.oc[1],through,Math.min(W,H)*.05]);
-    const te=R.end-.5,echo=clamp((t-te)/2.6),leave=R.T-t;
+    const te=END-.5,echo=clamp((t-te)/2.6),leave=R.T-t;
     return{rm,ri,t,W,H,cam:[fx,fy,s],pop,rip:rip.slice(0,7),
       front:Math.pow(echo,1.5)*Math.hypot(W,H)*.62,flow:Math.max(0,t-te)*1.15,bw:Math.max(15,Math.min(W,H)*.045),
-      melt:Math.min(W,H)*(.0035*smooth((t-R.end)/1)+.010*smooth((t-R.tb-.2)/2.2))*(1-smooth((.9-leave)/.9))+api.warp*Math.min(W,H)*.03,
+      melt:Math.min(W,H)*(.0035*smooth((t-END)/1)+.010*smooth((t-R.tb-.2)/2.2))*(1-smooth((.9-leave)/.9))+api.warp*Math.min(W,H)*.03,
       open:smooth(flood),fly:Math.max(0,t-z0-1.6)*.8*smooth((t-z0-1.6)/1.2),spin:.42*smooth((t-land)/2.2),exit:Math.pow(clamp((1.15-leave)/1.1),2.2),kal:api.kal,turn:api.turn,time:t};
   }
   function stampLive(ctx,rm,x,y,r,c,g){
@@ -375,7 +414,7 @@ function Hero(makeCanvas){
     mine.push({room:ri,x:thru?rm.oc[0]:x,y,g,thru,r:Math.max(rm.t*1.5,rm.O.h*.17),c:thru?rm.next:c,hit:!thru&&g>=0&&rm.at(x,y)?1:0,t:t+FLY,sx:(x-W/2)*.25,sy:H*.2,vx:(x-W/2)*.4,seed:x*31|0,lob:.07});
     if(mine.length>40)mine.shift();
   }
-  const api={build,draw,toss,where,lean:0,hold:0,grav:1,kal:0,turn:0,warp:0,seq:[0,1],length:()=>api.seq.reduce((a,i)=>a+ROOMS[i].T,0),get rooms(){return rooms}};return api;
+  const api={foot:0,build,draw,toss,where,lean:0,hold:0,grav:1,kal:0,turn:0,warp:0,seq:[0,1],length:()=>api.seq.reduce((a,i)=>a+ROOMS[i].T,0),get rooms(){return rooms}};return api;
 }
 
 // ---- the trippy layer: melts the picture, rings colour out from the word, and draws the tunnel ----
@@ -472,9 +511,11 @@ const hop=(x0,y0,x1,y1,up,p)=>[mix(x0,x1,p),mix(y0,y1,p)-4*up*p*(1-p)];
 const GATE_T=10.6,N44=44;
 const spread=(n,k)=>Array.from({length:n},(_,i)=>Math.floor((i+1)*k/n)>Math.floor(i*k/n));
 const PASS=[spread(N44,35),spread(N44,5)];
-const gateHeight=w=>{const cw=(w-w*.07)/2;return cw/22.9*41.5};
+// wide: eleven balls to a row. narrow: seven, so each one is half as big again on a phone
+const GATE=w=>w<560?{gap:.05,k:15.3,cols:7,side:3,bar:18.6,pit:11.6,high:42.6,num:5,sub:1.32}:{gap:.07,k:22.9,cols:11,side:5,bar:15.4,pit:13.2,high:41.5,num:6.2,sub:1.55};
+const gateHeight=w=>{const g=GATE(w);return(w-w*g.gap)/2/g.k*g.high};
 function gate(c,w,h,time,S={}){S.pos=[];
-  const t=wrap(time,GATE_T),gap=w*.07,cw=(w-gap)/2,r=cw/22.9,hw=2.9*r,bar=15.4*r,floor=bar+13.2*r,GAP=.13,FALL=.5,T0=.35;
+  const t=wrap(time,GATE_T),Q=GATE(w),gap=w*Q.gap,cw=(w-gap)/2,r=cw/Q.k,hw=2.9*r,bar=Q.bar*r,floor=bar+Q.pit*r,GAP=.13,FALL=.5,T0=.35;
   const out=clamp((t-9.5)/.9);
   for(let v=0;v<2;v++){
     const L=v*(cw+gap),cx=L+cw/2,pass=PASS[v];
@@ -486,8 +527,8 @@ function gate(c,w,h,time,S={}){S.pos=[];
     for(let i=0;i<N44;i++){
       const a=t-T0-i*GAP,ok=pass[i];
       let sx,sy;
-      if(ok){const j=nT++;const row=j/11|0,col=j%11;sx=L+cw/2+(col-5)*2.02*r;sy=floor-r-row*1.86*r;if(row%2)sx+=(col<5||col===5&&0?1:-1)*0}
-      else{const j=nB++,side=j%2,m=j/2|0,row=m/5|0,col=m%5;sx=side?cx+hw/2+r+col*2*r:cx-hw/2-r-col*2*r;sy=bar-r*1.35-row*2*r}
+      if(ok){const j=nT++;const row=j/Q.cols|0,col=j%Q.cols;sx=L+cw/2+(col-(Q.cols-1)/2)*2.02*r;sy=floor-r-row*1.86*r}
+      else{const j=nB++,side=j%2,m=j/2|0,row=m/Q.side|0,col=m%Q.side;sx=side?cx+hw/2+r+col*2*r:cx-hw/2-r-col*2*r;sy=bar-r*1.35-row*2*r}
       if(a<0)continue;
       let x,y,hit=a>=FALL;
       if(!hit){const p=a/FALL;x=cx+Math.sin(i*2.4)*r*.5*(1-p);y=mix(r*1.1,bar-(ok?0:r*1.35),p*p)}
@@ -505,8 +546,8 @@ function gate(c,w,h,time,S={}){S.pos=[];
     for(const b of balls)ball(c,b[0],b[1],r*.98*b[3],b[2]);
     // count, wiped clean by the ground colour behind it
     c.fillStyle=INK;c.textBaseline="alphabetic";c.textAlign="left";
-    c.font=`800 ${r*6.2}px ${FONT}`;const num=String(through),fade=1-ease(out*2);c.globalAlpha=fade;c.fillText(num,L,floor+r*7.6);
-    const nw=c.measureText(num).width;c.font=`500 ${Math.max(11,r*1.55)}px "Instrument Sans",system-ui,sans-serif`;c.fillText("of 44",L+nw+r*.9,floor+r*5.5);c.fillText("got past",L+nw+r*.9,floor+r*7.5);
+    c.font=`800 ${r*Q.num}px ${FONT}`;const num=String(through),fade=1-ease(out*2);c.globalAlpha=fade;c.fillText(num,L,floor+r*7.6);
+    const nw=c.measureText(num).width;c.font=`500 ${Math.max(11,r*Q.sub)}px "Instrument Sans",system-ui,sans-serif`;c.fillText("of 44",L+nw+r*.9,floor+r*5.5);c.fillText("got past",L+nw+r*.9,floor+r*7.5);
     c.globalAlpha=1;c.font=`600 ${Math.max(11.5,r*1.6)}px "Instrument Sans",system-ui,sans-serif`;c.fillText(v?"Current version":"First version",L,floor+r*11.4);
   }
 }
@@ -515,7 +556,7 @@ function gate(c,w,h,time,S={}){S.pos=[];
 const QUEUE_T=10,FIND=[ // size: severity score, hot: already used in attacks, risk: chance of being used soon
   {s:9.8,hot:0,risk:.03},{s:6.5,hot:0,risk:.42},{s:7.4,hot:1,risk:.95},{s:5.0,hot:0,risk:0},{s:8.8,hot:0,risk:.8},{s:4.3,hot:0,risk:.12},{s:6.9,hot:1,risk:.55}];
 const RANK=FIND.map((_,i)=>i).sort((a,b)=>FIND[b].hot-FIND[a].hot||FIND[b].risk-FIND[a].risk||FIND[b].s-FIND[a].s);
-const queueHeight=w=>Math.min(w*.86,540);
+const queueHeight=w=>w<560?w*1.06:Math.min(w*.86,540);
 function queue(c,w,h,time,S={}){S.pos=[];
   const t=wrap(time,QUEUE_T),n=FIND.length,sw=w/n,u=Math.min(sw,h*.2),top=k=>h*(.38+.5*k/(n-1)),out=clamp((t-8.7)/1.1);
   const stepY=k=>top(k)+(1-back((t-.05-k*.07)/.45))*(h-top(k)+4)+Math.pow(clamp(out*1.7-k*.08),2)*(h-top(k)+4);
@@ -523,7 +564,7 @@ function queue(c,w,h,time,S={}){S.pos=[];
   const land=(x,y,a,col,m)=>{for(let k=0;k<2;k++){const p=clamp((a-k*.1)/.6);if(p<=0||p>=1)continue;c.strokeStyle=col;c.lineWidth=u*.1*(1-p);c.beginPath();c.arc(x,y,u*m*(.4+1.5*(1-(1-p)**2)),0,TAU);c.stroke()}};
   FIND.forEach((f,i)=>{const go=3.9+RANK.indexOf(i)*.2;land((i+.5)*sw,top(i),t-1.07-i*.24,"#8b80ff",.5);if(RANK[i]!==i)land((RANK.indexOf(i)+.5)*sw,top(RANK.indexOf(i)),t-go-.62,f.hot?CORAL:"#8b80ff",.6)});
   FIND.forEach((f,i)=>{
-    const R=u*mix(.19,.47,(f.s-4)/6),rank=RANK.indexOf(i),a=t-.65-i*.24;if(a<0)return;
+    const R=u*(w<560?mix(.26,.52,(f.s-4)/6):mix(.19,.47,(f.s-4)/6)),rank=RANK.indexOf(i),a=t-.65-i*.24;if(a<0)return;
     const xa=(i+.5)*sw,xb=(rank+.5)*sw,go=3.9+rank*.2,p=ease((t-go)/.62),moving=t>go&&t<go+.62;
     let x=mix(xa,xb,p),y,sq=1;
     const F=.42;
@@ -550,9 +591,9 @@ function queue(c,w,h,time,S={}){S.pos=[];
 
 // SYN flood: hollow requests take every place and never finish. A real one finds no room.
 const SEATS_T=11,SN=7,SORD=[3,0,5,1,6,2,4];
-const seatsHeight=w=>Math.min(w*.72,360);
+const seatsHeight=w=>w<560?w*.86:Math.min(w*.72,360);
 function seats(c,w,h,time,S={}){S.pos=[];
-  const t=wrap(time,SEATS_T),sp=w/(SN+.6),R=sp*.36,y0=h*.7,X=i=>w/2+(i-(SN-1)/2)*sp,lw=Math.max(3,R*.24);
+  const t=wrap(time,SEATS_T),sp=w/(SN+(w<560?.3:.6)),R=sp*.36,y0=h*.7,X=i=>w/2+(i-(SN-1)/2)*sp,lw=Math.max(3,R*.24);
   const hollow=(x,y,k=1)=>{if(k<=0)return;c.lineWidth=lw;c.strokeStyle=INK;c.beginPath();c.arc(x,y,Math.max(.1,(R-lw/2)*k),0,TAU);c.stroke()};
   const clear=i=>6.75+SORD.indexOf(i)*.13,sit=y0-R*.16;
   // requests that keep coming and find nothing free
@@ -593,7 +634,7 @@ function door(c,w,h,p,from,to,paints){
 }
 
 const $=(s,e=document)=>[...e.querySelectorAll(s)],id=s=>document.getElementById(s),mk=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return c};
-const calm=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer:fine)").matches,button=id("play"),hint=id("hint");
+const calm=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer:fine)").matches,slim=matchMedia("(max-width:899px)"),button=id("play"),hint=id("hint");
 let playing=!calm.matches,raf=0,last=0,lean=0,quality=1,slow=0,seen_=0;
 const PIECES={gate:{draw:gate,high:gateHeight,still:8.2,T:GATE_T},queue:{draw:queue,high:queueHeight,still:7.4,T:QUEUE_T},seats:{draw:seats,high:seatsHeight,still:4.95,T:SEATS_T}};
 // sharp on phones, and lighter on big laptop screens so it stays smooth
@@ -606,13 +647,13 @@ try{gl=heroEl.getContext("webgl",{alpha:false,antialias:false,depth:false,powerP
 if(gl&&!trip){const c=heroEl.cloneNode();heroEl.replaceWith(c)}
 const stage=id("hero");
 const top=add(stage,{cx:trip?{setTransform(){}}:null,still:8.1,cap:2.5e6,
-  ready(w,h,d){if(trip){if(!scene)scene=mk(1,1);scene.width=stage.width;scene.height=stage.height;scene.cx=scene.getContext("2d");scene.cx.setTransform(d,0,0,d,0,0)}hero.build(w,h,d);if(trip)trip.forget()},
+  ready(w,h,d){if(trip){if(!scene)scene=mk(1,1);scene.width=stage.width;scene.height=stage.height;scene.cx=scene.getContext("2d");scene.cx.setTransform(d,0,0,d,0,0)}hero.foot=slim.matches?h<430?60:80:0;hero.build(w,h,d);if(trip)trip.forget()},
   paint(it){if(trip&&!gl.isContextLost())trip.render(hero.draw(scene.cx,it.t,true),scene,stage.width,stage.height);else if(!trip)hero.draw(it.cx,it.t)}});
 stage.addEventListener("webglcontextlost",e=>e.preventDefault());
 stage.addEventListener("webglcontextrestored",()=>{trip=Trip(gl);top.dirty=true;wake()});
 
 for(const cv of $("[data-piece]")){const n=cv.dataset.piece,P=PIECES[n];PIECES[n].it=add(cv,{S:{},T:P.T,still:P.still,high:P.high,paint:it=>{it.cx.clearRect(0,0,it.w,it.h);P.draw(it.cx,it.w,it.h,it.t,it.S)}})}
-for(const cv of $(".door")){const paints=cv.dataset.paint.split(",");add(cv,{door:true,p:-1,paint:it=>door(it.cx,it.w,it.h,Math.max(0,it.p),cv.dataset.from,cv.dataset.to,paints)})}
+for(const cv of $(".door")){const paints=cv.dataset.paint.split(",");add(cv,{door:true,last:cv.classList.contains("end"),p:-1,paint:it=>door(it.cx,it.w,it.h,Math.max(0,it.p),cv.dataset.from,cv.dataset.to,paints)})}
 function size(it,force){
   const w=it.cv.clientWidth;if(!w)return;
   if(it.high){const h=Math.round(it.high(w));if(it.cv.style.height!==h+"px")it.cv.style.height=h+"px"}
@@ -620,7 +661,8 @@ function size(it,force){
   const d=sharp(w,h,it.cap)*(it===top?quality:1);it.w=w;it.h=h;it.cv.width=Math.round(w*d);it.cv.height=Math.round(h*d);it.cx.setTransform(d,0,0,d,0,0);
   if(it.ready)it.ready(w,h,d);it.dirty=true;wake();
 }
-function progress(it){const b=it.cv.getBoundingClientRect(),vh=innerHeight;return calm.matches&&!playing?.3:clamp((vh*.8-b.top)/(vh*.4+b.height))}
+function progress(it){const b=it.cv.getBoundingClientRect(),vh=innerHeight;if(calm.matches&&!playing)return .3;const p=clamp((vh*.8-b.top)/(vh*.4+b.height));
+  return it.last&&slim.matches?p*.84:p} // on a phone the last one stays a window above Contact
 let word="";
 function frame(now){
   raf=0;const gap=now-last,dt=Math.min(.05,gap/1000||0);last=now;let again=false;
