@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en"><!--
+  You opened the source. Good habit.
+  Gur anzr unf n ubyr va vg. Guebj fbzrguvat guebhtu vg.
+--><head><meta charset="utf-8">
+<title>Sachin Borse portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sachin Borse, M.Tech cybersecurity student at KIIT. Tools that check what a system exposes, shown in motion.">
+<meta property="og:title" content="Sachin Borse"><meta property="og:type" content="website">
+<meta property="og:description" content="M.Tech cybersecurity student at KIIT. Tools that check what a system exposes, shown in motion. Six flags are hidden on the page.">
+<link rel="canonical" href="https://sachinborse-2003.github.io/"><meta property="og:url" content="https://sachinborse-2003.github.io/"><meta property="og:image" content="https://sachinborse-2003.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17121f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2317121f'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ffd62e' stroke='%23ff5b50' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Unbounded:wght@400..900&display=swap">
+<style>
+:root{--ink:#17121f;--sun:#ffd62e;--coral:#ff5b50;--blue:#4a3df0;--milk:#fff4e3;--pad:max(5vw,20px);--show:"Unbounded","Arial Rounded MT Bold","Trebuchet MS",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--milk);font:400 18px/1.55 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--show);margin:0;text-wrap:balance}
+h1{font-size:15px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+h2{font-size:clamp(33px,5.6vw,76px);font-weight:800;line-height:1.02;letter-spacing:-.035em}
+h3{font-size:clamp(20px,2vw,26px);font-weight:700;line-height:1.2;letter-spacing:-.02em}
+p{margin:0;max-width:56ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:2px}
+a:hover{text-decoration-thickness:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+canvas{display:block;width:100%}
+.top{height:52px;padding-inline:var(--pad);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top nav{display:flex;gap:clamp(12px,2vw,28px);font-size:15px;font-weight:500}
+.top a{text-decoration:none;padding-block:12px}.top a:hover{text-decoration:underline}
+#hero{height:calc(100vh - 116px);height:calc(100svh - 116px);min-height:430px;cursor:crosshair;touch-action:manipulation;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.under{height:64px;padding-inline:var(--pad);display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:16px;font-weight:500}
+button{font:600 15px/1 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--milk);border:0;border-radius:99px;min-height:44px;padding:0 20px;cursor:pointer;white-space:nowrap}
+button:hover{background:var(--sun)}
+section{padding:clamp(28px,5vw,72px) var(--pad) clamp(40px,6vw,88px)}
+.say{font:700 clamp(27px,4.3vw,60px)/1.12 var(--show);letter-spacing:-.035em;max-width:21ch;text-wrap:balance}
+.lead{padding-top:clamp(44px,7vw,110px);display:grid;gap:clamp(26px,3vw,44px)}
+.lead p+p{font-size:clamp(18px,1.5vw,21px)}
+.sun{background:var(--sun);color:var(--ink)}.blue{background:var(--blue)}.coral{background:var(--coral);color:var(--ink)}.milk{background:var(--milk);color:var(--ink)}
+.door{height:clamp(320px,62vh,600px);height:clamp(320px,62svh,600px)}
+.two{display:grid;gap:30px clamp(36px,6vw,100px);align-items:center}
+.txt{display:grid;gap:18px}
+.txt h2{margin-bottom:6px}
+.go{font-weight:600;display:inline-block;padding-block:8px;justify-self:start}
+.key{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:12px}
+.key li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;line-height:1.35}
+.key i{justify-self:center;border-radius:50%;background:var(--milk);width:18px;height:18px}
+.key .hot{background:var(--coral);width:24px;height:24px}
+.key .hop{animation:hop .62s cubic-bezier(.3,.6,.5,1) infinite alternate;margin-top:10px}
+.key .big{width:36px;height:36px}
+@keyframes hop{to{transform:translateY(-14px)}}
+.still .hop{animation:none}
+.wide{margin-inline:calc(var(--pad)*-1);margin-bottom:clamp(30px,4vw,56px)}
+.split{display:grid;gap:28px clamp(36px,6vw,100px)}
+.half+.half{margin-top:clamp(56px,7vw,100px)}
+dl{margin:0;display:grid;gap:26px}
+dt{font:700 clamp(20px,2vw,26px)/1.2 var(--show);letter-spacing:-.02em}
+dd{margin:6px 0 0;max-width:50ch}
+.small{font-size:16px}
+.contact{padding-bottom:56px;display:grid;gap:22px}
+.contact a{font-weight:600;overflow-wrap:anywhere}
+footer{padding:0 var(--pad) 32px;font-size:15px}
+@media (min-width:900px){
+ .two{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+ .two.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}.flip .art{order:2}
+ .lead{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}
+ .split{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+ h1{font-size:17px}.top{height:56px}
+ #hero{height:calc(100vh - 120px);height:calc(100svh - 120px)}
+}
+.stop{appearance:none;-webkit-appearance:none;border:0;padding:0;margin:0;min-height:0;font:inherit;display:inline-block;position:relative;vertical-align:baseline;width:.21em;height:.21em;border-radius:50%;background:currentColor;margin-left:.05em;cursor:text}
+.stop::after{content:"";position:absolute;inset:-16px}.stop:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.stop.gone{visibility:hidden}
+.runner{position:absolute;left:0;top:0;border-radius:50%;z-index:5;pointer-events:none;will-change:transform}
+h2{--a:#ff5b50;--b:#c92f7d;--c:#6155ff;text-shadow:.03em .03em 0 var(--a),.06em .06em 0 var(--b),.09em .09em 0 var(--c);animation:lean 7s ease-in-out infinite alternate}
+.sun h2{--a:#ff9d45;--b:#ff5b50;--c:#c92f7d}.blue h2{--a:#ff5b50;--b:#c92f7d;--c:#2a1650}.coral h2{--a:#ff8f7a;--b:#ffd62e;--c:#fff4e3}.milk h2{--a:#ffd62e;--b:#ff5b50;--c:#6155ff}
+@keyframes lean{50%{text-shadow:-.03em .035em 0 var(--a),-.06em .07em 0 var(--b),-.09em .105em 0 var(--c)}100%{text-shadow:.035em -.02em 0 var(--a),.07em -.04em 0 var(--b),.105em -.06em 0 var(--c)}}
+.still h2{animation:none}
+footer{display:grid;gap:30px;font-size:15px}.found{display:grid;gap:14px;border-top:2px solid #3d3350;padding-top:26px}
+.found ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 18px}
+.found li{display:flex;align-items:center;gap:8px;font-weight:600;overflow-wrap:anywhere}
+.found li::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:3px solid #7a6d92;box-sizing:border-box}
+.found li.got::before{border:0;background:var(--k)}
+#toast{position:fixed;z-index:9;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translate(-50%,160%);max-width:calc(100vw - 32px);background:var(--milk);color:var(--ink);border-radius:22px;padding:14px 22px;font-weight:600;font-size:16px;line-height:1.35;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;transition:transform .45s cubic-bezier(.2,1.4,.4,1);box-shadow:0 0 0 5px var(--coral),0 0 0 10px #c92f7d,0 0 0 15px #4b1f86;visibility:hidden}
+#toast.up{transform:translate(-50%,-14px);visibility:visible}
+#toast b{font-family:var(--show);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere;font-size:15px}
+#toast button{background:var(--ink);color:var(--milk)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><h1>Sachin Borse</h1><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></header>
+<main>
+<canvas id="hero" role="img" aria-label="Paint balls are thrown into an empty dark space. Where they hit, they leave paint on letters you couldn't see, until the name Sachin Borse shows. One last ball goes through the hole in the O, and the view follows it into the next room."></canvas>
+<div class="under"><span id="hint">Tap anywhere to throw one</span><button id="play" type="button">Pause</button></div>
+
+<section class="lead">
+ <p class="say">You can't see a system from outside. So you throw things at it and read what bounces back<button class="stop" id="stop" type="button" aria-label="Full stop"></button></p>
+ <p>I'm an M.Tech cybersecurity student at KIIT. I studied computer science and built web and mobile apps first. Now I'm learning security, mostly by making tools that check what a system exposes.</p>
+</section>
+
+<canvas class="door" data-from="#17121f" data-to="#ffd62e" data-paint="#fff4e3,#ff5b50,#6155ff" aria-hidden="true"></canvas>
+<section class="sun" id="projects"><div class="two">
+ <canvas class="art" data-piece="gate" role="img" aria-label="Forty-four harmful changes are dropped on two versions of a gate. In the first version 35 get past. In the current version 5 do."></canvas>
+ <div class="txt"><h2>HardenCTL</h2>
+ <p>My M.Tech industry project. You write down what a Linux server should expose. HardenCTL scans what it really exposes, shows the difference, and proposes fixes that can be undone.</p>
+ <p>A language model can suggest a fix, but it never runs anything. Fixed checks decide what may run. Here, 44 harmful changes are thrown at those checks.</p>
+ <p>Five still get through, so there is work left. Undoing a run put every file back exactly in 30 of 30 runs. These are my own lab runs, listed in the README.</p>
+ <p>Written in Python, and built with Claude Code.</p>
+ <a class="go" href="https://github.com/SachinBorse-2003/hardenctl" target="_blank" rel="noopener">See the code on GitHub</a></div>
+</div></section>
+
+<canvas class="door" data-from="#ffd62e" data-to="#4a3df0" data-paint="#17121f,#ff5b50,#fff4e3" aria-hidden="true"></canvas>
+<section class="blue">
+ <canvas class="wide" data-piece="queue" role="img" aria-label="Seven balls land on a staircase in the order they were found, then hop into a new order. The ones already used in attacks go to the top step, then the likeliest to be used, then the most severe."></canvas>
+ <div class="split"><div class="txt"><h2>VulnInspect</h2>
+ <p>A command-line tool in Python. It scans a target with Nmap, matches what it finds to known weaknesses, and puts the most urgent ones first in an HTML report.</p>
+ <a class="go" href="https://github.com/SachinBorse-2003/VulnInspect" target="_blank" rel="noopener">See the code on GitHub</a></div>
+ <div class="txt"><h3>How it sorts them</h3>
+ <ul class="key"><li><i class="hot"></i><span>Coral goes first: it's already used in real attacks (CISA KEV)</span></li><li><i class="hop"></i><span>Then the bounciest: more likely to be used soon (EPSS)</span></li><li><i class="big"></i><span>Then the biggest: a higher severity score (CVSS)</span></li></ul>
+ <p class="small">The seven balls are an example, not a real scan.</p></div></div>
+</section>
+
+<canvas class="door" data-from="#4a3df0" data-to="#ff5b50" data-paint="#fff4e3,#ffd62e,#17121f" aria-hidden="true"></canvas>
+<section class="coral"><div class="two flip">
+ <canvas class="art" data-piece="seats" role="img" aria-label="Hollow balls take every place in a row and don't leave. A solid yellow ball knocks along the row and finds none free. When the hollow ones time out, it gets a place."></canvas>
+ <div class="txt"><h2>Industrial lab</h2>
+ <p>Coursework: a small plant network in virtual machines. A firewall sits between the two sides, and I ran a SYN flood from Kali against the Modbus port, 502.</p>
+ <p>The hollow balls are connections that are started and never finished. They take the places, so the real one in yellow has to wait.</p>
+ <p>Built with pfSense, OpenPLC, Factory IO and Kali.</p></div>
+</div></section>
+
+<canvas class="door" data-from="#ff5b50" data-to="#fff4e3" data-paint="#17121f,#ffd62e,#6155ff" aria-hidden="true"></canvas>
+<section class="milk" id="work">
+ <div class="half split"><h2>Work</h2><dl>
+  <div><dt>CodeWorld</dt><dd>Full stack intern, July 2023 to May 2024. Worked on DoodhERP, a mobile app for milk vendors' accounts.</dd></div>
+  <div><dt>Transcom General Trading</dt><dd>Company website and logo.</dd></div>
+  <div><dt>SportsEXE</dt><dd>A football jersey shop, built with Next.js and Firebase.</dd></div></dl></div>
+ <div class="half split"><h2>Study</h2><dl>
+  <div><dt>M.Tech Cybersecurity</dt><dd>KIIT University, 2025 to 2027</dd></div>
+  <div><dt>B.Tech Computer Science</dt><dd>N. B. Navale Sinhgad College of Engineering, 2020 to 2024. Best Project of the Year at Prayog, 2023 and 2024.</dd></div>
+  <div><dt>Certification</dt><dd>BIA dual certification in cyber security and ethical hacking, 2024 to 2025</dd></div>
+  <div><dt>Practising now</dt><dd>PortSwigger's web security labs and TryHackMe</dd></div></dl></div>
+</section>
+
+<canvas class="door" data-from="#fff4e3" data-to="#17121f" data-paint="#ff5b50,#ffd62e,#6155ff" aria-hidden="true"></canvas>
+<section class="contact" id="contact"><h2>Contact</h2>
+ <p><a href="https://github.com/SachinBorse-2003" target="_blank" rel="noopener">github.com/SachinBorse-2003</a></p>
+ <p><a href="https://www.linkedin.com/in/sachin-borse-50a762221/" target="_blank" rel="noopener">linkedin.com/in/sachin-borse-50a762221</a></p></section>
+</main>
+<footer>
+ <div class="found"><p><b>Six flags are hidden on this page.</b> <span id="count">You've found none yet.</span></p><ul id="flags"><li></li><li></li><li></li><li></li><li></li><li></li></ul></div>
+ <p><span id="end">That's all you can see from outside</span></p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+(()=>{
+// The opening piece. An invisible word hangs in the air. Paint balls are thrown at it.
+// Where they hit, they leave paint, so the word appears. The last ball goes through the
+// hole in the O and does not come back, and we follow it into the next room.
+const TAU=Math.PI*2,clamp=(x,a=0,b=1)=>x<a?a:x>b?b:x,mix=(a,b,p)=>a+(b-a)*p;
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const back=p=>{const c=2.2;p=clamp(p)-1;return 1+(c+1)*p*p*p+c*p*p};
+const INK="#17121f",SUN="#ffd62e",CORAL="#ff5b50",BLUE="#6155ff",MILK="#fff4e3";
+
+function disc(c,x,y,r,col,sq=1,an=0){if(r<=0)return;c.fillStyle=col;c.beginPath();if(sq===1)c.arc(x,y,r,0,TAU);else c.ellipse(x,y,r*sq,r/sq,an,0,TAU);c.fill()}
+// a ball with a flat shade on one side, so it reads as round without any blur
+function ball(c,x,y,r,col,ground){if(r<.4)return;disc(c,x,y,r,col);if(r<3)return;c.save();c.beginPath();c.arc(x,y,r,0,TAU);c.clip();c.globalAlpha=.22;c.fillStyle=col===INK?"#fff":"#000";c.beginPath();c.rect(x-r,y-r,2*r,2*r);c.arc(x-r*.28,y-r*.3,r*1.02,0,TAU,true);c.fill("evenodd");c.restore()}
+
+// Letters drawn as rounded strokes, so they can be stretched tall without getting fatter.
+function glyph(c,ch,x,y,w,h,t){
+  const x0=x+t/2,x1=x+w-t/2,y0=y+t/2,y1=y+h-t/2,r=(x1-x0)/2,cx=(x0+x1)/2,m=y+h/2,b=y+h,q=Math.min(r,(m-y0)/2),R=Math.min(r,(y1-y0)/2);
+  const V=Math.min(R,m-t*.62-y0),end=m-t*.52,hi=k=>Math.min(end,Math.max(y+h*.29,y0+k+t*.35)),lo=k=>2*m-hi(k);
+  const run=(k,...p)=>{c.moveTo(p[0],p[1]);for(let i=2;i<p.length-2;i+=2)c.arcTo(p[i],p[i+1],p[i+2],p[i+3],k);c.lineTo(p[p.length-2],p[p.length-1])};
+  c.beginPath();
+  if(ch==="O"){c.moveTo(x0,m);c.arcTo(x0,y0,cx,y0,R);c.arcTo(x1,y0,x1,m,R);c.arcTo(x1,y1,cx,y1,R);c.arcTo(x0,y1,x0,m,R);c.closePath()}
+  else if(ch==="I"){c.moveTo(cx,y);c.lineTo(cx,b)}
+  else if(ch==="N"||ch==="A"){run(R,x0,b,x0,y0,cx,y0);run(R,cx,y0,x1,y0,x1,b);if(ch==="A"){c.moveTo(x0,y+h*.64);c.lineTo(x1,y+h*.64)}}
+  else if(ch==="H"){c.moveTo(x0,y);c.lineTo(x0,b);c.moveTo(x1,y);c.lineTo(x1,b);c.moveTo(x0,m);c.lineTo(x1,m)}
+  else if(ch==="S")run(q,x1,hi(q),x1,y0,x0,y0,x0,m,x1,m,x1,y1,x0,y1,x0,lo(q));
+  else if(ch==="C")run(V,x1,hi(V),x1,y0,x0,y0,x0,y1,x1,y1,x1,lo(V));
+  else if(ch==="G"){run(V,x1,hi(V)-t*.12,x1,y0,x0,y0,x0,y1,x1,y1,x1,m+t*.35);c.moveTo(x1+t/2,m+t*.35);c.lineTo(cx-t*.1,m+t*.35)}
+  else if(ch==="B"){c.moveTo(x0,y);c.lineTo(x0,b);run(q,x0,y0,x1,y0,x1,m,x0,m);run(q,x0,m,x1,m,x1,y1,x0,y1)}
+  else if(ch==="R"){c.moveTo(x0,y);c.lineTo(x0,b);run(q,x0,y0,x1,y0,x1,m,x0,m);run(q,x0,m,x1,m,x1,b)}
+  else if(ch==="K"){c.moveTo(x0,y);c.lineTo(x0,b);run(q,x1,y,x1,m,x0,m);run(q,x0,m,x1,m,x1,b)}
+  else if(ch==="E"){c.moveTo(x+w,y0);c.lineTo(x0,y0);c.lineTo(x0,y1);c.lineTo(x+w,y1);c.moveTo(x0,m);c.lineTo(x+w*.88,m)}
+  else if(ch==="T"){c.moveTo(x,y0);c.lineTo(x+w,y0);c.moveTo(cx,y);c.lineTo(cx,b)}
+  else if(ch==="L"){c.moveTo(x0,y);c.lineTo(x0,y1);c.lineTo(x+w,y1)}
+  c.lineWidth=t;c.lineJoin="miter";c.stroke();
+}
+const PINK="#ff5fa8";
+const ROOMS=[
+  // main: the paint each letter mostly gets, so every letter reads as one shape. echo: the colours that ring out from the finished word
+  {words:["SACHIN","BORSE"],hole:7,bg:INK,paint:[SUN,CORAL,MILK,BLUE],main:[SUN,CORAL,MILK,BLUE,SUN,CORAL,MILK,BLUE,CORAL,SUN,MILK],slab:"#3d3350",T:14.4,start:.8,end:6.5,tb:8.8,extra:.8,
+   ring:["#3d1a72","#4b1f86","#5a2496","#6a2aa6"],echo:["#17121f","#2a1650","#4b1f86","#8a2391","#c92f7d","#8a2391","#4b1f86","#2a1650"]},
+  {words:["LOOK","AGAIN"],hole:2,bg:SUN,paint:[INK,CORAL,BLUE],main:[INK,CORAL,BLUE,INK,CORAL,INK,BLUE,INK,CORAL],slab:"#c99a00",T:13,start:.55,end:5.7,tb:7.5,small:.78,extra:.5,
+   ring:["#ffc7a8","#ffb3c1","#ffc7a8","#ffd08a"],echo:["#ffd62e","#ffbd33","#ff9d45","#ff8069","#ff7a9c","#ff8069","#ff9d45","#ffbd33"]},
+  // only for people who found everything
+  {words:["ROOT","ACCESS"],hole:1,bg:PINK,paint:[SUN,INK,MILK,BLUE],main:[SUN,INK,MILK,BLUE,INK,MILK,SUN,INK,MILK,SUN],slab:"#a82f6d",T:13,start:.4,end:4.6,tb:7.4,extra:.5,
+   ring:["#c98bff","#ff8f6b","#d987ee","#f07ad0"],echo:["#ff5fa8","#e24fb8","#b745cc","#8447dc","#5a55e6","#8447dc","#b745cc","#e24fb8"]}];
+function Hero(makeCanvas){
+  let W=0,H=0,D=1,rooms=[],paint,slab,scratch,pc,sc,xc,cur=-1,baked=0,mine=[];
+  const Z0=-.74,FLY=.62;
+  function layout(R){
+    const mx=Math.max(14,W*.045),top=H*.075,bot=H*.075,gapY=H*.045,lh=(H-top-bot-gapY)/2,L=[];
+    // stroke weight: as heavy as the tighter line allows, and the same on both lines
+    const need=R.words.map(s=>[...s].reduce((a,c)=>a+(c==="I"?.36:1),0));
+    const gx=Math.max(6,W*.016);
+    const lw=R.words.map((s,i)=>(W-2*mx-gx*(s.length-1))/need[i]);
+    const t=Math.min(Math.min(...lw)*.305,lh*.22);
+    const wd=R.words.map(s=>{const n=[...s].filter(c=>c!=="I").length,k=s.length-n;return Math.min((W-2*mx-gx*(s.length-1)-k*t)/n,lh*.98)});
+    R.words.forEach((s,i)=>{
+      const n=[...s].filter(c=>c!=="I").length,k=s.length-n,w=wd[i];
+      let x=(W-(w*n+k*t+gx*(s.length-1)))/2;
+      const hh=Math.min(lh,Math.min(...wd)*4.1),y=(H-2*hh-gapY)/2+i*(hh+gapY);
+      for(const ch of s){const ww=ch==="I"?t:w;L.push({ch,x,y,w:ww,h:hh,t});x+=ww+gx}
+    });
+    return L;
+  }
+  function build(w,h,d){
+    W=w;H=h;D=d;cur=-1;mine=[];
+    const mk=()=>{const c=makeCanvas(Math.ceil(W*D),Math.ceil(H*D));const x=c.getContext("2d");x.setTransform(D,0,0,D,0,0);return[c,x]};
+    [paint,pc]=mk();[slab,xc]=mk();
+    const S=Math.ceil(Math.min(W,H)*.5*D);scratch=makeCanvas(S,S);sc=scratch.getContext("2d");
+    rooms=api.seq.map((id,ri)=>{const R=ROOMS[id],nextBg=ROOMS[api.seq[(ri+1)%api.seq.length]].bg;
+      const L=layout(R),O=L[R.hole],t=O.t,rand=rng(77+id*13);
+      const[mask,mc]=mk();mc.strokeStyle="#000";
+      L.forEach((g,i)=>{if(i!==R.hole)glyph(mc,g.ch,g.x,g.y,g.w,g.h,g.t)});
+      // coarse map of where the letters are, O included
+      const q=Math.max(3,t/7),gw=Math.ceil(W/q),gh=Math.ceil(H/q),small=makeCanvas(gw,gh),mm=small.getContext("2d");
+      mm.setTransform(1/q,0,0,1/q,0,0);mm.strokeStyle="#000";L.forEach(g=>glyph(mm,g.ch,g.x,g.y,g.w,g.h,g.t));
+      const px=mm.getImageData(0,0,gw,gh).data,solid=new Uint8Array(gw*gh);
+      for(let i=0;i<solid.length;i++)solid[i]=px[i*4+3]>120?1:0;
+      const at=(x,y)=>{const i=(x/q|0),j=(y/q|0);return i>=0&&j>=0&&i<gw&&j<gh&&solid[j*gw+i]};
+      // choose hits until every bit of every letter has paint on it
+      const hits=[],big=Math.max(t*1.5,O.h*.17);
+      L.forEach((g,gi)=>{
+        let left=[],last=0;for(let j=Math.max(0,g.y/q|0);j<gh&&j*q<g.y+g.h;j++)for(let i=Math.max(0,g.x/q|0);i<gw&&i*q<g.x+g.w;i++)if(solid[j*gw+i])left.push(j*gw+i);
+        while(left.length){
+          const k=left[rand()*left.length|0],x=(k%gw+.5)*q,y=((k/gw|0)+.5)*q,r=big*(.9+rand()*.55);
+          let c=R.main[gi];if(rand()>.7){do c=R.paint[rand()*R.paint.length|0];while(c===last||(gi===R.hole&&c===nextBg))}last=c;
+          hits.push({x,y,r,c,g:gi,hit:1});
+          const r2=(r*.93)**2;left=left.filter(k=>{const dx=(k%gw+.5)*q-x,dy=((k/gw|0)+.5)*q-y;return dx*dx+dy*dy>r2});
+        }
+      });
+      for(let i=hits.length-1;i>0;i--){const j=rand()*(i+1)|0;[hits[i],hits[j]]=[hits[j],hits[i]]}
+      // the first throws land where they read best, near the middle
+      const order=hits.slice(),near=order.reduce((a,b)=>Math.hypot(b.x-W/2,b.y-H*.42)<Math.hypot(a.x-W/2,a.y-H*.42)?b:a);
+      order.splice(order.indexOf(near),1);order.unshift(near);
+      // some throws miss and carry on into the dark
+      const nMiss=Math.round(order.length*.15),throws=order.slice();
+      for(let i=0,g=0;i<nMiss&&g<4000;g++){const x=W*(.04+rand()*.92),y=H*(.04+rand()*.9),m=t*.42;
+        if(at(x,y)||at(x-m,y)||at(x+m,y)||at(x,y-m)||at(x,y+m))continue;
+        throws.splice(3+rand()*(throws.length-3)|0,0,{x,y,c:R.paint[rand()*R.paint.length|0],hit:0});i++}
+      const n=throws.length,lead=[0,1.05*R.extra,1.85*R.extra];
+      throws.forEach((b,i)=>{
+        b.t=i<3?R.start+lead[i]:mix(R.start+2.35*R.extra,R.end,Math.pow((i-3)/(n-4),.8));
+        b.sx=(rand()-.5)*W*.34;b.sy=H*(.17+rand()*.05);b.vx=(rand()-.5)*W*.32;b.seed=rand()*1e4|0;b.lob=.05+rand()*.07});
+      throws.sort((a,b)=>a.t-b.t);
+      const cw=O.w-2*t;
+      return{R,L,O,t,mask,at,throws,oc:[O.x+O.w/2,O.y+O.h/2],cw,ball:Math.max(t*.4,big*.27)*(R.small||1),last:Math.min(t*.42,cw*.37),bg:R.bg,next:nextBg,tb:R.tb,df:far(L)};
+    });
+  }
+  // how far every point is from the word, on a coarse grid (exact two-pass transform)
+  function far(L){
+    const q=Math.max(2.4,Math.sqrt(W*H/9e4)),w=Math.ceil(W/q),h=Math.ceil(H/q),k=2,cv=makeCanvas(w*k,h*k),c=cv.getContext("2d");
+    c.setTransform(k/q,0,0,k/q,0,0);c.strokeStyle="#000";L.forEach(g=>glyph(c,g.ch,g.x,g.y,g.w,g.h,g.t));
+    const px=c.getImageData(0,0,w*k,h*k).data,W2=w*k,H2=h*k,INF=1e9,n=Math.max(W2,H2),f=new Float64Array(n),d=new Float64Array(n),v=new Int32Array(n),z=new Float64Array(n+1),g=new Float64Array(W2*H2);
+    for(let i=0;i<g.length;i++)g[i]=px[i*4+3]>127?0:INF;
+    const line=m=>{let k=0;v[0]=0;z[0]=-INF;z[1]=INF;for(let q=1;q<m;q++){let s;do{const r=v[k];s=(f[q]+q*q-f[r]-r*r)/(2*q-2*r)}while(s<=z[k]&&--k>-1);k++;v[k]=q;z[k]=s;z[k+1]=INF}k=0;for(let q=0;q<m;q++){while(z[k+1]<q)k++;d[q]=(q-v[k])**2+f[v[k]]}};
+    for(let x=0;x<W2;x++){for(let y=0;y<H2;y++)f[y]=g[y*W2+x];line(H2);for(let y=0;y<H2;y++)g[y*W2+x]=d[y]}
+    for(let y=0;y<H2;y++){for(let x=0;x<W2;x++)f[x]=g[y*W2+x];line(W2);for(let x=0;x<W2;x++)g[y*W2+x]=d[x]}
+    const max=Math.hypot(W,H),out=new Uint8Array(w*h*4);
+    for(let y=0;y<h;y++)for(let x=0;x<w;x++){let a=0;for(let i=0;i<k;i++)for(let j=0;j<k;j++)a+=Math.sqrt(g[(y*k+i)*W2+x*k+j]);const u=Math.min(65535,Math.round(a/(k*k)*q/k/max*65535)),o=(y*w+x)*4;out[o]=u>>8;out[o+1]=u&255;out[o+3]=255}
+    return{w,h,q,max,data:out};
+  }
+  // put one round of paint on the letters only
+  const box=(rm,g)=>{const o=rm.L[g],m=o.t*.1;return[o.x-m,o.y-m,o.w+2*m,o.h+2*m]};
+  function stamp(ctx,rm,x,y,r,c,g){
+    const s=Math.min(scratch.width,Math.ceil(r*2*D)+4),ox=Math.round((x-r)*D)-2,oy=Math.round((y-r)*D)-2;
+    sc.setTransform(1,0,0,1,0,0);sc.globalCompositeOperation="source-over";sc.clearRect(0,0,s,s);
+    lid(rm,g,ox,oy);sc.fillStyle=c;sc.beginPath();sc.arc(x*D-ox,y*D-oy,r*D,0,TAU);sc.fill();sc.restore();
+    sc.globalCompositeOperation="destination-in";sc.drawImage(rm.mask,-ox,-oy);
+    ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(scratch,0,0,s,s,ox,oy,s,s);ctx.restore();
+  }
+  // keep the paint on the letter that was hit
+  const lid=(rm,g,ox,oy)=>{const b=box(rm,g);sc.save();sc.beginPath();sc.rect(b[0]*D-ox,b[1]*D-oy,b[2]*D,b[3]*D);sc.clip()};
+  const reset=()=>{for(const c of[pc,xc]){c.save();c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,paint.width,paint.height);c.restore()}baked=0};
+  const oval=(c,cx,cy,a,b)=>{const q=Math.min(a,b);c.moveTo(cx,cy-b);c.arcTo(cx+a,cy-b,cx+a,cy,q);c.arcTo(cx+a,cy+b,cx,cy+b,q);c.arcTo(cx-a,cy+b,cx-a,cy,q);c.arcTo(cx-a,cy-b,cx,cy-b,q);c.closePath()};
+  function hole(c,o){oval(c,o.x+o.w/2,o.y+o.h/2,o.w/2-o.t,o.h/2-o.t)}
+  function ring(c,o){oval(c,o.x+o.w/2,o.y+o.h/2,o.w/2,o.h/2);hole(c,o)}
+  const proj=(X,Y,z)=>[W/2+(X-W/2)/(1+z),H*.46+(Y-H*.46)/(1+z),1/(1+z)];
+  function flight(b,p,r){ // p 0..1 on the way in
+    const z=Z0*(1-p),X=mix(W/2+b.sx,b.x,p),Y=mix(H*.46+b.sy,b.y,p)-Math.sin(Math.PI*p)*H*b.lob,[x,y,s]=proj(X,Y,z);return[x,y,r*s]}
+  // which room are we in, and how far into it
+  function where(time){const total=api.length();let t=((time%total)+total)%total,ri=0;while(t>=ROOMS[api.seq[ri]].T){t-=ROOMS[api.seq[ri]].T;ri++}return[t,ri]}
+  const smooth=p=>{p=clamp(p);return p*p*(3-2*p)};
+  // gl: leave the background, the echoes and the tunnel to the shader and draw only the solid things
+  function draw(ctx,time,gl){
+    if(!rooms.length)return null;
+    const[t,ri]=where(time),rm=rooms[ri],R=rm.R,th=rm.throws,r0=rm.ball,GROW=.24,land=rm.tb+.95,G=api.grav;
+    if(cur!==ri||(baked&&th[baked-1]&&th[baked-1].t+GROW>t)){reset();if(cur!==ri)mine=[];cur=ri}
+    const mineNow=mine.filter(b=>b.room===ri);
+    while(baked<th.length&&th[baked].t+GROW<=t){const b=th[baked++];if(b.hit){stamp(pc,rm,b.x,b.y,b.r,b.c,b.g);stamp(xc,rm,b.x,b.y,b.r,R.slab,b.g)}}
+    // a visitor's ball that went through the hole
+    const lucky=mineNow.find(b=>b.thru&&b.t<=t);if(lucky){mine=[];if(t<land&&api.onHole)api.onHole(time+land-t)}
+    // camera
+    const z0=land+.12,zp=clamp((t-z0)/2.5),e=smooth(zp),full=1.12*Math.max(W/rm.cw,H/(rm.O.h-2*rm.t))*1.05,s=Math.pow(full,e);
+    const pop=t>R.end+.28?Math.pow(Math.sin(clamp((t-R.end-.28)/.5)*Math.PI),2)*.035:0,sway=.9*Math.sin(t*.95+.4)*(1-.75*api.hold)+api.lean*api.hold,dk=rm.t*.36,dx=dk*Math.sin(sway),dy=dk*Math.cos(sway);
+    if(gl){ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore()}else{ctx.fillStyle=R.bg;ctx.fillRect(0,0,W,H)}
+    ctx.save();
+    const fx=mix(rm.oc[0],W/2,clamp(e*1.6)),fy=mix(rm.oc[1],H/2,clamp(e*1.6));
+    ctx.translate(fx,fy);ctx.scale(s,s);ctx.translate(-rm.oc[0],-rm.oc[1]);
+    if(pop){ctx.translate(W/2,H/2);ctx.scale(1+pop,1+pop);ctx.translate(-W/2,-H/2)}
+    // the last throw, and what it opens
+    const q=(t-rm.tb)/.95,through=q>=1?t-land:-1,flood=clamp((through-.1)/.4);
+    if(s<full*.999){
+      // rings of sound around every hit, behind the word
+      for(const b of th){const a=t-b.t;if(!b.hit||a<0||a>.75)continue;for(let k=0;k<2;k++){const p=clamp((a-k*.1)/.6);if(p<=0||p>=1)continue;ctx.strokeStyle=R.ring[k];ctx.lineWidth=rm.t*.5*(1-p);ctx.beginPath();ctx.arc(b.x,b.y,b.r*(.9+1.7*(1-(1-p)*(1-p))),0,TAU);ctx.stroke()}}
+      // balls that missed
+      for(const b of th){if(b.hit)continue;const a=t-b.t;if(a<0||a>1.1)continue;const[x,y,k]=proj(b.x,b.y+a*a*H*.05*G,a*5.2);ball(ctx,x,y,r0*k,b.c)}
+      if(through>=0&&through<.2){const k=proj(rm.oc[0],rm.oc[1],through*3)[2];ball(ctx,rm.oc[0],rm.oc[1],rm.last*k,rm.next)}
+    }
+    const fill=()=>{if(flood<=0||gl)return;ctx.save();ctx.beginPath();hole(ctx,rm.O);ctx.clip();disc(ctx,rm.oc[0],rm.oc[1],rm.O.h*.55*Math.pow(flood,1.6)+r0*.4,rm.next);ctx.restore()};
+    fill();
+    // the word: a slab of depth, then paint
+    const steps=Math.max(2,Math.round(dk/(s>2?2:1.2))),big=s>9; // by then only the O is on screen
+    if(!big){for(let i=steps;i>0;i--)ctx.drawImage(slab,dx*i/steps,dy*i/steps,W,H)}
+    if(s<full*.999){
+      const mk=[];for(const b of th)if(b.hit&&b.t<=t&&b.g===R.hole)mk.push(b);
+      for(const b of mineNow)if(b.hit&&b.t<=t&&b.g===R.hole)mk.push(b);
+      if(mk.length){
+        const paintO=(k,col)=>{ctx.save();ctx.translate(dx*k,dy*k);ctx.beginPath();ring(ctx,rm.O);ctx.clip("evenodd");for(const b of mk){const g=back((t-b.t)/GROW);disc(ctx,b.x,b.y,b.r*g,col||b.c)}ctx.restore()};
+        for(let i=Math.min(steps,8);i>0;i--)paintO(i/Math.min(steps,8),R.slab);
+        if(gl&&flood>0){ctx.save();ctx.globalCompositeOperation="destination-out";ctx.beginPath();hole(ctx,rm.O);ctx.fill();ctx.restore()}
+        fill();paintO(0);
+      }
+    }
+    if(!big){
+      ctx.drawImage(paint,0,0,W,H);
+      const fresh=[];for(let i=baked;i<th.length&&th[i].t<=t;i++)if(th[i].hit&&th[i].g!==R.hole)fresh.push(th[i]);
+      for(const b of fresh.concat(mineNow.filter(b=>b.hit&&b.t<=t&&b.g!==R.hole)))stampLive(ctx,rm,b.x,b.y,b.r*back((t-b.t)/GROW),b.c,b.g);
+    }
+    // in front: spray, bounces, then balls on the way in with their echoes behind them
+    const live=th.concat(mineNow);
+    if(s<full*.999){for(const b of live){const a=t-b.t;if(!b.hit||a<0||a>1.25)continue;
+      if(a<.42){const rr=rng(b.seed);for(let i=0;i<6;i++){const an=rr()*TAU,sp=b.r*(1.3+rr()*1.5),p=1-Math.pow(1-a/.42,3);disc(ctx,b.x+Math.cos(an)*sp*p,b.y+Math.sin(an)*sp*p+a*a*H*.25*G,r0*(.12+rr()*.2)*(1-a/.42),b.c)}}
+      const sq=a<.09?1+1.1*Math.sin(a/.09*Math.PI):1,z=-Math.min(a*.42,.42),[x,y,k]=proj(b.x+b.vx*a,b.y-G*H*.16*a+G*H*1.25*a*a,z);
+      if(sq!==1)disc(ctx,b.x,b.y,r0*sq,b.c);else ball(ctx,x,y,r0*k*(1-.6*a/1.25)*(1-.75*api.kal),b.c)}
+    const inbound=(b,p,r)=>{for(let k=4;k>0;k--){const p2=p-k*.045;if(p2<=0)continue;const[x,y,rr]=flight(b,p2,r);disc(ctx,x,y,rr*(1-k*.13),R.ring[k-1])}const[x,y,rr]=flight(b,p,r);ball(ctx,x,y,rr*(1-.45*api.kal),b.c)};
+    for(const b of live){const p=1-(b.t-t)/FLY;if(p<0||p>=1)continue;inbound(b,p,b.thru?rm.last:r0)}
+    if(q>=0&&q<1){const p=1-Math.pow(1-q,1.35),b={x:rm.oc[0],y:rm.oc[1],sx:-W*.05,sy:H*.2,lob:.06,c:rm.next},[x,y,r]=flight(b,p,rm.last);ball(ctx,x,y,r,rm.next)}}
+    ctx.restore();
+    if(!gl){if(zp>=1){ctx.fillStyle=rm.next;ctx.fillRect(0,0,W,H)}return null}
+    // everything the shader needs for this moment
+    const rip=[];for(let i=th.length-1;i>=0&&rip.length<6;i--){const a=t-th[i].t;if(th[i].hit&&a>0&&a<1.5)rip.push([th[i].x,th[i].y,a,Math.min(W,H)*.012])}
+    for(const b of mineNow){const a=t-b.t;if(a>0&&a<1.5&&rip.length<7)rip.push([b.x,b.y,a,Math.min(W,H)*.02])}
+    if(through>0&&through<1.6)rip.unshift([rm.oc[0],rm.oc[1],through,Math.min(W,H)*.05]);
+    const te=R.end-.5,echo=clamp((t-te)/2.6),leave=R.T-t;
+    return{rm,ri,t,W,H,cam:[fx,fy,s],pop,rip:rip.slice(0,7),
+      front:Math.pow(echo,1.5)*Math.hypot(W,H)*.62,flow:Math.max(0,t-te)*1.15,bw:Math.max(15,Math.min(W,H)*.045),
+      melt:Math.min(W,H)*(.0035*smooth((t-R.end)/1)+.010*smooth((t-R.tb-.2)/2.2))*(1-smooth((.9-leave)/.9))+api.warp*Math.min(W,H)*.03,
+      open:smooth(flood),fly:Math.max(0,t-z0-1.6)*.8*smooth((t-z0-1.6)/1.2),spin:.42*smooth((t-land)/2.2),exit:Math.pow(clamp((1.15-leave)/1.1),2.2),kal:api.kal,turn:api.turn,time:t};
+  }
+  function stampLive(ctx,rm,x,y,r,c,g){
+    if(r<=0)return;const s=Math.min(scratch.width,Math.ceil(r*2*D)+4),ox=Math.round((x-r)*D)-2,oy=Math.round((y-r)*D)-2;
+    sc.setTransform(1,0,0,1,0,0);sc.globalCompositeOperation="source-over";sc.clearRect(0,0,s,s);lid(rm,g,ox,oy);sc.fillStyle=c;sc.beginPath();sc.arc(x*D-ox,y*D-oy,r*D,0,TAU);sc.fill();sc.restore();
+    sc.globalCompositeOperation="destination-in";sc.drawImage(rm.mask,-ox,-oy);ctx.drawImage(scratch,0,0,s,s,ox/D,oy/D,s/D,s/D);
+  }
+  // the visitor's own throw
+  function toss(x,y,time){
+    const[t,ri]=where(time),rm=rooms[ri];if(!rm||t>rm.tb+.2)return;
+    const ok=rm.R.paint.filter(k=>k!==rm.next),c=ok[(x*7+y*3|0)%ok.length],g=rm.L.findIndex(o=>x>=o.x&&x<=o.x+o.w&&y>=o.y&&y<=o.y+o.h);
+    const a=rm.cw/2+5,b=rm.O.h/2-rm.t+5,ex=Math.abs(x-rm.oc[0]),ey=Math.max(0,Math.abs(y-rm.oc[1])-(b-a)),thru=ex*ex+ey*ey<a*a;
+    mine.push({room:ri,x:thru?rm.oc[0]:x,y,g,thru,r:Math.max(rm.t*1.5,rm.O.h*.17),c:thru?rm.next:c,hit:!thru&&g>=0&&rm.at(x,y)?1:0,t:t+FLY,sx:(x-W/2)*.25,sy:H*.2,vx:(x-W/2)*.4,seed:x*31|0,lob:.07});
+    if(mine.length>40)mine.shift();
+  }
+  const api={build,draw,toss,where,lean:0,hold:0,grav:1,kal:0,turn:0,warp:0,seq:[0,1],length:()=>api.seq.reduce((a,i)=>a+ROOMS[i].T,0),get rooms(){return rooms}};return api;
+}
+
+// ---- the trippy layer: melts the picture, rings colour out from the word, and draws the tunnel ----
+const VERT="attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0.,1.);}";
+const FRAG=`precision highp float;
+varying vec2 v;
+uniform sampler2D uTex,uFar;
+uniform vec2 uRes,uGrid,uOc,uHole;
+uniform vec3 uCam,uBg,uNext;
+uniform vec3 uEcho[8],uTun[6],uTwo[6];
+uniform vec4 uRip[7];
+uniform float uCell,uMax,uPx,uTime,uFront,uFlow,uBw,uMelt,uOpen,uFly,uSpin,uExit,uKal,uTurn,uPop;
+const float PI=3.14159265;
+float cell(vec2 i){vec4 t=texture2D(uFar,(clamp(i,vec2(0.),uGrid-1.)+.5)/uGrid);return (t.r*65280.+t.g*255.)/65535.*uMax;}
+float farAt(vec2 p){vec2 g=p/uCell-.5,i=floor(g),f=g-i;return mix(mix(cell(i),cell(i+vec2(1.,0.)),f.x),mix(cell(i+vec2(0.,1.)),cell(i+vec2(1.,1.)),f.x),f.y);}
+// how many times bigger the hole would have to be to reach this point
+float gauge(vec2 d){float a=uHole.x,c=max(uHole.y-a,0.);d=abs(d);float y=max(d.y,0.),k=y*c,q=dot(d,d);
+  float round_=q/(k+sqrt(max(k*k+(a*a-c*c)*q,0.))+1e-5),side=d.x/a;return y<=side*c?side:round_;}
+// deep inside, the tunnel turns round whatever the shape of the letter
+float deep(vec2 d){float m=gauge(d),r=length(d)/sqrt(uHole.x*max(uHole.y,uHole.x));return mix(min(r,m),m,smoothstep(.3,1.,m));}
+vec3 echoCol(float i){i=mod(i,8.);vec3 c=uEcho[0];for(int k=1;k<8;k++)if(abs(i-float(k))<.5)c=uEcho[k];return c;}
+vec3 tunCol(float i,float o){i=mod(i,6.);vec3 c=mix(uTun[0],uTwo[0],o);for(int k=1;k<6;k++)if(abs(i-float(k))<.5)c=mix(uTun[k],uTwo[k],o);return c;}
+void main(){
+  vec2 p=vec2(v.x,1.-v.y)*uRes,C=uRes*.5;
+  float f=520./min(uRes.x,uRes.y);
+  if(uKal>0.){vec2 d=p-C;float r=length(d),a=atan(d.y,d.x)+uTurn,n=PI/3.;a=mod(a,2.*n);a=abs(a-n);a+=uTurn*.6-PI*.5;p=mix(p,C+r*vec2(cos(a),sin(a)),uKal);}
+  p+=uMelt*vec2(sin(p.y*.013*f+uTime*1.25)+.5*sin(p.y*.029*f-uTime*1.6+p.x*.011*f),cos(p.x*.010*f+uTime*1.05)+.5*cos(p.x*.024*f+uTime*1.8+p.y*.013*f));
+  for(int i=0;i<7;i++){vec4 r=uRip[i];if(r.w>0.){vec2 d=p-r.xy;float l=length(d)+1e-3,w=l-r.z*uRes.y*.55-10.,s=uRes.y*.06;p+=d/l*r.w*exp(-w*w/(2.*s*s))*exp(-r.z*2.4)*sin(w/s*2.2);}}
+  vec2 q=(p-uCam.xy)/uCam.z+uOc;
+  float s=uCam.z,px=uPx/s;
+  vec3 col=uBg;
+  if(uFront>0.){
+    float d=farAt((q-uRes*.5)/(1.+uPop)+uRes*.5),bw=uBw/pow(s,.55),gap=uBw*.42;
+    d+=uBw*.22*(sin(q.x*.021*f+uTime*1.1)+cos(q.y*.017*f-uTime*.9))*smoothstep(gap,gap*4.,d);
+    float x=(d-gap)/bw-uFlow,i=floor(x),aa=clamp(px*1.3/bw,.001,.5);
+    vec3 e=mix(echoCol(i),echoCol(i+1.),smoothstep(1.-aa,1.,x-i));
+    float on=smoothstep(gap-px,gap+px,d)*(1.-smoothstep(uFront-px,uFront+px,d));
+    col=mix(col,e,on);
+  }
+  if(uOpen>0.){
+    vec2 d=q-uOc;float m=gauge(d);
+    float tw=uSpin*log(max(m,1e-4)),cs=cos(tw),sn=sin(tw);vec2 d2=mat2(cs,sn,-sn,cs)*d;float m2=max(deep(d2),1e-4);
+    float K=1.2,x=log(m2)*K-uFly,i=floor(x),fr=x-i,aa=clamp(px*K/(m2*uHole.x),.002,.5);
+    float ang=atan(d2.y,d2.x)/(2.*PI)+.5,seg=ang*6.,si=floor(seg),sf=seg-si,ap=clamp(px*6./(6.283*max(length(d2),.5)),.002,.5);
+    float odd=mod(si,2.),wall=smoothstep(.0,aa,fr-.0)*(1.-smoothstep(.76-aa,.76,fr));
+    vec3 a1=tunCol(i,0.),a2=tunCol(i,1.),b1=tunCol(i+1.,0.),b2=tunCol(i+1.,1.);
+    vec3 near_=mix(a1,a2,odd),other=mix(a2,a1,odd);
+    vec3 c=mix(near_,other,smoothstep(1.-ap,1.,sf));
+    vec3 n=mix(mix(b1,b2,odd),mix(b2,b1,odd),smoothstep(1.-ap,1.,sf));c=mix(mix(c,n,.5),c,wall);
+    float core=max(uExit*1.02,.035);
+    c=mix(uNext,c,smoothstep(core-px/uHole.x*1.5,core,mix(deep(d),m,smoothstep(.4,.9,uExit))));
+    float in_=1.-smoothstep(uOpen-px/uHole.x*1.5,uOpen,m);
+    col=mix(col,c,in_);
+  }
+  vec2 uv=p/uRes;float ok=step(0.,uv.x)*step(uv.x,1.)*step(0.,uv.y)*step(uv.y,1.);
+  vec4 t=texture2D(uTex,uv)*ok;
+  gl_FragColor=vec4(t.rgb+col*(1.-t.a),1.);
+}`;
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
+// two sets of colours with matching brightness: neighbours differ in hue, so it swirls without flickering
+const TUNNEL=["#17121f","#4b1f86","#c92f7d","#ff5b50","#ffd62e","#ff7a45"].map(rgb),TWO=["#1d1a45","#2f2aa8","#6155ff","#ff62a5","#ffcf9a","#e87bd0"].map(rgb);
+function Trip(gl,upload){
+  const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o)||"shader");return o};
+  const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VERT));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FRAG));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw new Error("link");
+  gl.useProgram(pr);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  const at=gl.getAttribLocation(pr,"a");gl.enableVertexAttribArray(at);gl.vertexAttribPointer(at,2,gl.FLOAT,false,0,0);
+  const U={};const u=n=>n in U?U[n]:(U[n]=gl.getUniformLocation(pr,n));
+  const tex=(unit,mode)=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,t);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,mode);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,mode);return t};
+  tex(0,gl.LINEAR);tex(1,gl.NEAREST);gl.uniform1i(u("uTex"),0);gl.uniform1i(u("uFar"),1);
+  gl.uniform3fv(u("uTun[0]"),new Float32Array(TUNNEL.flat()));gl.uniform3fv(u("uTwo[0]"),new Float32Array(TWO.flat()));
+  let room=null;
+  return{forget(){room=null},render(st,scene,bw,bh){
+    const rm=st.rm;gl.viewport(0,0,bw,bh);
+    if(room!==rm){room=rm;const f=rm.df;gl.activeTexture(gl.TEXTURE1);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,f.w,f.h,0,gl.RGBA,gl.UNSIGNED_BYTE,f.data);
+      gl.uniform2f(u("uGrid"),f.w,f.h);gl.uniform1f(u("uCell"),f.q);gl.uniform1f(u("uMax"),f.max);gl.uniform2f(u("uRes"),st.W,st.H);gl.uniform1f(u("uPx"),st.W/bw);
+      gl.uniform2f(u("uOc"),rm.oc[0],rm.oc[1]);gl.uniform2f(u("uHole"),rm.cw/2,rm.O.h/2-rm.t);gl.uniform3fv(u("uBg"),new Float32Array(rgb(rm.bg)));gl.uniform3fv(u("uNext"),new Float32Array(rgb(rm.next)));gl.uniform3fv(u("uEcho[0]"),new Float32Array(rm.R.echo.map(rgb).flat()))}
+    gl.activeTexture(gl.TEXTURE0);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);
+    if(upload)upload(gl,scene);else gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,scene);
+    gl.uniform3f(u("uCam"),st.cam[0],st.cam[1],st.cam[2]);
+    const r=new Float32Array(28);st.rip.forEach((a,i)=>r.set(a,i*4));gl.uniform4fv(u("uRip[0]"),r);
+    // a colour front that has crossed the hole edge fills it completely once we are flying
+    for(const[n,k]of[["uTime","time"],["uFront","front"],["uFlow","flow"],["uBw","bw"],["uMelt","melt"],["uFly","fly"],["uSpin","spin"],["uKal","kal"],["uTurn","turn"],["uPop","pop"]])gl.uniform1f(u(n),st[k]);
+    gl.uniform1f(u("uOpen"),st.open>=1?1:st.open);gl.uniform1f(u("uExit"),st.exit);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }};
+}
+
+// ---- pieces for the project sections. Each is a pure function of time. ----
+const ease=p=>{p=clamp(p);return p*p*(3-2*p)},wrap=(t,T)=>((t%T)+T)%T;
+const FONT='"Unbounded","Arial Rounded MT Bold","Trebuchet MS",sans-serif';
+const hop=(x0,y0,x1,y1,up,p)=>[mix(x0,x1,p),mix(y0,y1,p)-4*up*p*(1-p)];
+
+// HardenCTL: 44 harmful changes dropped on two versions of the same gate.
+const GATE_T=10.6,N44=44;
+const spread=(n,k)=>Array.from({length:n},(_,i)=>Math.floor((i+1)*k/n)>Math.floor(i*k/n));
+const PASS=[spread(N44,35),spread(N44,5)];
+const gateHeight=w=>{const cw=(w-w*.07)/2;return cw/22.9*41.5};
+function gate(c,w,h,time,S={}){S.pos=[];
+  const t=wrap(time,GATE_T),gap=w*.07,cw=(w-gap)/2,r=cw/22.9,hw=2.9*r,bar=15.4*r,floor=bar+13.2*r,GAP=.13,FALL=.5,T0=.35;
+  const out=clamp((t-9.5)/.9);
+  for(let v=0;v<2;v++){
+    const L=v*(cw+gap),cx=L+cw/2,pass=PASS[v];
+    // is the flap open for the ball that is about to arrive?
+    const k=Math.floor((t-T0-FALL+GAP*.6)/GAP),st=i=>i>=0&&i<N44?+pass[i]:0,f=((t-T0-FALL+GAP*.6)/GAP)-k;
+    let open=mix(st(k-1),st(k),clamp(f/.45));if(out>0)open=1;
+    let through=0,nT=0,nB=0;
+    const balls=[];
+    for(let i=0;i<N44;i++){
+      const a=t-T0-i*GAP,ok=pass[i];
+      let sx,sy;
+      if(ok){const j=nT++;const row=j/11|0,col=j%11;sx=L+cw/2+(col-5)*2.02*r;sy=floor-r-row*1.86*r;if(row%2)sx+=(col<5||col===5&&0?1:-1)*0}
+      else{const j=nB++,side=j%2,m=j/2|0,row=m/5|0,col=m%5;sx=side?cx+hw/2+r+col*2*r:cx-hw/2-r-col*2*r;sy=bar-r*1.35-row*2*r}
+      if(a<0)continue;
+      let x,y,hit=a>=FALL;
+      if(!hit){const p=a/FALL;x=cx+Math.sin(i*2.4)*r*.5*(1-p);y=mix(r*1.1,bar-(ok?0:r*1.35),p*p)}
+      else if(ok){const got=v&&S.caught&&S.caught.has(nT-1);if(!got)through++;const p=clamp((a-FALL)/.34);[x,y]=hop(cx,bar,sx,sy,0,p);y=mix(bar,sy,p*(.6+.4*p));const b=clamp((a-FALL-.34)/.2);y-=Math.sin(b*Math.PI)*r*.9}
+      else{const p=clamp((a-FALL)/.44);[x,y]=hop(cx,bar-r*1.35,sx,sy,3.6*r+Math.abs(sx-cx)*.12,p);const b=clamp((a-FALL-.44)/.16);y-=Math.sin(b*Math.PI)*r*.5}
+      if(out>0)y+=Math.pow(clamp(out*1.25-(i%7)*.035),2)*h*.8;
+      if(v&&ok&&a>FALL+.34&&out<=0)S.pos.push({x,y,i:nT-1});
+      balls.push([x,y,hit&&!ok||v&&ok&&S.caught&&S.caught.has(nT-1)?INK:CORAL,ease(a/.1)*(1-ease(out*1.7-.45))]);
+    }
+    // the wall, and a flap over the hole
+    c.strokeStyle=INK;c.lineWidth=r*.7;c.lineCap="butt";
+    const slide=ease(out*1.6)*(cw/2-hw/2);
+    c.beginPath();c.moveTo(L,bar);c.lineTo(cx-hw/2-slide,bar);c.moveTo(cx+hw/2+slide,bar);c.lineTo(L+cw,bar);c.moveTo(L,floor+r*.35);if(out<=0){c.lineTo(L+cw,floor+r*.35)}c.stroke();
+    if(out<=0){const an=open*1.35;c.beginPath();c.moveTo(cx-hw/2,bar);c.lineTo(cx-hw/2+Math.cos(an)*hw/2,bar+Math.sin(an)*hw/2);c.moveTo(cx+hw/2,bar);c.lineTo(cx+hw/2-Math.cos(an)*hw/2,bar+Math.sin(an)*hw/2);c.stroke()}
+    for(const b of balls)ball(c,b[0],b[1],r*.98*b[3],b[2]);
+    // count, wiped clean by the ground colour behind it
+    c.fillStyle=INK;c.textBaseline="alphabetic";c.textAlign="left";
+    c.font=`800 ${r*6.2}px ${FONT}`;const num=String(through),fade=1-ease(out*2);c.globalAlpha=fade;c.fillText(num,L,floor+r*7.6);
+    const nw=c.measureText(num).width;c.font=`500 ${Math.max(11,r*1.55)}px "Instrument Sans",system-ui,sans-serif`;c.fillText("of 44",L+nw+r*.9,floor+r*5.5);c.fillText("got past",L+nw+r*.9,floor+r*7.5);
+    c.globalAlpha=1;c.font=`600 ${Math.max(11.5,r*1.6)}px "Instrument Sans",system-ui,sans-serif`;c.fillText(v?"Current version":"First version",L,floor+r*11.4);
+  }
+}
+
+// VulnInspect: findings land in scan order, then hop into the order that matters.
+const QUEUE_T=10,FIND=[ // size: severity score, hot: already used in attacks, risk: chance of being used soon
+  {s:9.8,hot:0,risk:.03},{s:6.5,hot:0,risk:.42},{s:7.4,hot:1,risk:.95},{s:5.0,hot:0,risk:0},{s:8.8,hot:0,risk:.8},{s:4.3,hot:0,risk:.12},{s:6.9,hot:1,risk:.55}];
+const RANK=FIND.map((_,i)=>i).sort((a,b)=>FIND[b].hot-FIND[a].hot||FIND[b].risk-FIND[a].risk||FIND[b].s-FIND[a].s);
+const queueHeight=w=>Math.min(w*.86,540);
+function queue(c,w,h,time,S={}){S.pos=[];
+  const t=wrap(time,QUEUE_T),n=FIND.length,sw=w/n,u=Math.min(sw,h*.2),top=k=>h*(.38+.5*k/(n-1)),out=clamp((t-8.7)/1.1);
+  const stepY=k=>top(k)+(1-back((t-.05-k*.07)/.45))*(h-top(k)+4)+Math.pow(clamp(out*1.7-k*.08),2)*(h-top(k)+4);
+  for(let k=0;k<n;k++){const y=stepY(k);c.fillStyle=k%2?"#3024b8":"#372ac9";c.fillRect(Math.floor(k*sw),y,Math.ceil(sw)+.5,h-y+1)}
+  const land=(x,y,a,col,m)=>{for(let k=0;k<2;k++){const p=clamp((a-k*.1)/.6);if(p<=0||p>=1)continue;c.strokeStyle=col;c.lineWidth=u*.1*(1-p);c.beginPath();c.arc(x,y,u*m*(.4+1.5*(1-(1-p)**2)),0,TAU);c.stroke()}};
+  FIND.forEach((f,i)=>{const go=3.9+RANK.indexOf(i)*.2;land((i+.5)*sw,top(i),t-1.07-i*.24,"#8b80ff",.5);if(RANK[i]!==i)land((RANK.indexOf(i)+.5)*sw,top(RANK.indexOf(i)),t-go-.62,f.hot?CORAL:"#8b80ff",.6)});
+  FIND.forEach((f,i)=>{
+    const R=u*mix(.19,.47,(f.s-4)/6),rank=RANK.indexOf(i),a=t-.65-i*.24;if(a<0)return;
+    const xa=(i+.5)*sw,xb=(rank+.5)*sw,go=3.9+rank*.2,p=ease((t-go)/.62),moving=t>go&&t<go+.62;
+    let x=mix(xa,xb,p),y,sq=1;
+    const F=.42;
+    if(a<F)y=mix(R*1.1,top(i)-R,(a/F)**2);
+    else{
+      const lift=Math.abs(rank-i)*h*.035+h*.16;
+      y=mix(top(i),top(rank),p)-R-(rank===i?0:4*lift*p*(1-p));
+      const b=a-F;if(b<.36){const q=b/.36;y-=4*q*(1-q)*h*.055}
+      // the likelier it is to be used, the higher it bounces
+      const H=f.risk*u*.62;if(H>2){const per=.34+.42*Math.sqrt(f.risk),since=t>go+.62?t-go-.62:Math.max(0,b-.36),stop=t>go+.62?99:Math.max(0,go-t),u=(since/per)%1,cyc=Math.floor(since/per),left=t<go?(cyc+1)*per-since<=stop:true;if(!moving&&left)y-=4*u*(1-u)*H;if(!moving&&(u<.08||u>.92))sq=1.09}
+      if(b<.07)sq=1.2;
+    }
+    if(out>0)y+=Math.pow(clamp(out*1.7-rank*.08),2)*(h+R*2);
+    const heat=clamp((t-3.05-(rank%2)*.16)/.36),pulse=f.hot?1+.26*Math.sin(heat*Math.PI):1,rr=R*pulse*ease(a/.12)*(1-ease(out*2.1-rank*.08-.75));
+    S.pos[i]={x,y,r:R};
+    if(i===0&&S.burst>=0){ // blown up by a visitor
+      const b=S.burst;if(b<.3){ball(c,x+Math.sin(b*90)*R*.08,y,R*(1+b*3.2),MILK);return}
+      const g=(b-.3)/.9;if(g<1){const rr=rng(9);for(let k=0;k<26;k++){const an=rr()*TAU,sp=u*(1.2+rr()*3.4);disc(c,x+Math.cos(an)*sp*(1-(1-g)**3),y+Math.sin(an)*sp*(1-(1-g)**3)+g*g*u*1.6,R*(.1+rr()*.22)*(1-g),[SUN,CORAL,MILK,"#8b80ff"][k%4])}land(x,y,b-.3,SUN,1)}return}
+    if(sq!==1){disc(c,x,y+rr*(1-1/sq),rr,f.hot&&heat>=1?CORAL:MILK,sq)}
+    else ball(c,x,y-(pulse-1)*R,rr,f.hot&&heat>=1?CORAL:MILK);
+    if(f.hot&&heat>0&&heat<1)disc(c,x,y-(pulse-1)*R,rr*back(heat),CORAL);
+  });
+}
+
+// SYN flood: hollow requests take every place and never finish. A real one finds no room.
+const SEATS_T=11,SN=7,SORD=[3,0,5,1,6,2,4];
+const seatsHeight=w=>Math.min(w*.72,360);
+function seats(c,w,h,time,S={}){S.pos=[];
+  const t=wrap(time,SEATS_T),sp=w/(SN+.6),R=sp*.36,y0=h*.7,X=i=>w/2+(i-(SN-1)/2)*sp,lw=Math.max(3,R*.24);
+  const hollow=(x,y,k=1)=>{if(k<=0)return;c.lineWidth=lw;c.strokeStyle=INK;c.beginPath();c.arc(x,y,Math.max(.1,(R-lw/2)*k),0,TAU);c.stroke()};
+  const clear=i=>6.75+SORD.indexOf(i)*.13,sit=y0-R*.16;
+  // requests that keep coming and find nothing free
+  for(let j=0;j<16;j++){const a=t-2.35-j*.27;if(a<0||a>1.35)continue;const i=(j*3+1)%SN,x0=X(i)+Math.sin(j*5)*sp*.8,hit=.42,yT=sit-R*1.95;let x,y;
+    if(a<hit){const p=a/hit;x=mix(x0,X(i),p);y=mix(R*1.2,yT,p*p)}else{const b=a-hit;x=X(i)+(i===0?1:i===SN-1?-1:j%2?1:-1)*sp*1.4*b;y=yT-h*1.05*b+h*1.95*b*b}hollow(x,y,ease(a/.1)*(1-ease((a-hit-.4)/.26)))}
+  for(let i=0;i<SN;i++){
+    const a=t-.4-SORD.indexOf(i)*.24,out=S.popped&&i in S.popped?S.popped[i]:null,k=out!==null?1-ease(out/.16):1-ease((t-clear(i))/.2);if(a>.4&&k===1)S.pos.push({x:X(i),y:sit,i});if(out!==null&&out<.5&&a>0){const g=out/.5;for(let n=0;n<8;n++){const an=n/8*TAU+.3;disc(c,X(i)+Math.cos(an)*R*(1+g*1.6),sit+Math.sin(an)*R*(1+g*1.6),R*.16*(1-g),INK)}}
+    if(a>0&&k>0){const F=.4;let y;if(a<F)y=mix(R*1.2,sit,(a/F)**2);else{const b=(a-F)/.26;y=sit-(b<1?4*b*(1-b)*R*.7:0)}hollow(X(i),y,k*ease(a/.1))}
+  }
+  // the real one: knocks along the row, then gets its place once there is one
+  const path=[[X(0)+sp*.5,h*.1],[X(0),sit-R*1.98],[X(2),sit-R*1.98],[X(4),sit-R*1.98],[X(6),sit-R*1.98],[X(6)+sp*.5,h*.98]],D=.52,s=(t-3.7)/D;
+  if(s>0&&s<path.length-1){const k=Math.floor(s),p=s-k,[x,y]=hop(...path[k],...path[k+1],k===0?h*.02:k===4?h*.2:h*.22,k===0?p:p);ball(c,x,y,R*.97*(k===0?ease(p/.2):k===4?1-ease((p-.55)/.4):1),SUN)}
+  const b=t-7.95;if(b>0&&t<10.9){const F=.55;let x=X(3),y;if(b<F){const p=b/F;x=mix(w*.14,X(3),p);y=mix(R*1.2,sit,p*p)}else{const q=(b-F)/.34,q2=(b-F-.34)/.2;y=sit-(q<1?4*q*(1-q)*R*1.5:q2<1&&q2>0?4*q2*(1-q2)*R*.45:0)}
+    let k=ease(b/.12);if(t>10.1){const e=clamp((t-10.1)/.5);y=mix(y,h*.12,e*(2-e));k=1-ease((e-.6)/.4)}ball(c,x,y,R*.97*k,SUN)}
+  // the places
+  c.strokeStyle=INK;c.lineCap="round";c.lineWidth=lw*1.35;
+  for(let i=0;i<SN;i++){const dip=(()=>{const a=t-.8-SORD.indexOf(i)*.24;return a>0&&a<.2?Math.sin(a/.2*Math.PI)*R*.18:0})();c.beginPath();c.arc(X(i),y0+dip,R+lw*1.1,.12*Math.PI,.88*Math.PI);c.stroke();c.beginPath();c.moveTo(X(i),y0+dip+R+lw*1.1);c.lineTo(X(i),h*.93);c.stroke()}
+  c.beginPath();c.moveTo(X(0)-R,h*.93);c.lineTo(X(SN-1)+R,h*.93);c.stroke();c.lineCap="butt";
+}
+
+// Between sections: an O inside an O inside an O, and the scroll flies you through them.
+function door(c,w,h,p,from,to,paints){
+  p=clamp(p);c.fillStyle=from;c.fillRect(0,0,w,h);if(p>=1){c.fillStyle=to;c.fillRect(0,0,w,h);return}
+  const oh=h*.7,ow=clamp(w*.36,oh*.66,oh*1.3),a=ow/2,b=oh/2,cx=w/2,cy=h/2,N=7,rho=.7,m=Math.min(a,b);
+  const last=m*rho**(N-1),full=1.08*Math.hypot(w,h)/2/last,s=Math.pow(full,p*p*.35+p*.65);
+  const cols=[paints[0],from,paints[1],paints[2],from,paints[0],to];
+  for(let k=0;k<N;k++){
+    const g=rho**k*s,f=Math.max(0,1-k/2.6),A=(m+(a-m)*f)*g,B=(m+(b-m)*f)*g,rot=(k*.34)*Math.sin(p*3.4)+(k?.22*Math.sin(p*9+k):0)*f,next=k<N-1?rho**(k+1)*s*m:0;
+    if(next>Math.hypot(w,h)/2)continue;
+    c.save();c.translate(cx+Math.sin(p*7+k*.7)*m*.05*g*(k&&k<N-1?1:0),cy);c.rotate(rot);
+    const path=()=>{const q=Math.min(A,B);c.beginPath();c.moveTo(0,-B);c.arcTo(A,-B,A,0,q);c.arcTo(A,B,0,B,q);c.arcTo(-A,B,-A,0,q);c.arcTo(-A,-B,0,-B,q);c.closePath()};
+    if(k===0||cols[k]!==from){const d=m*.09*g;c.save();c.rotate(-rot);c.translate(Math.sin(p*4-1)*d,d);c.rotate(rot);c.fillStyle="rgba(0,0,0,.26)";path();c.fill();c.restore()}
+    path();c.fillStyle=cols[k];c.fill();
+    if(cols[k]!==from&&k<N-1){path();c.clip();const n=3,c2=paints[(k+1)%3]===cols[k]?paints[(k+2)%3]:paints[(k+1)%3];for(let j=0;j<n;j++){const an=j/n*TAU+p*2.6*(k%2?-1:1)+k;disc(c,Math.cos(an)*A*1.05,Math.sin(an)*B*1.05,Math.min(A,B)*.62,c2)}}
+    c.restore();
+  }
+  if(p<.22){const q=p/.22,z=-.84*(1-q),k=1/(1+z);ball(c,cx+w*.1*(1-q),cy+h*.55*(1-q)-Math.sin(Math.PI*q)*h*.1,last*mix(3.6,.95,Math.pow(q,.6)),to)}
+}
+
+const $=(s,e=document)=>[...e.querySelectorAll(s)],id=s=>document.getElementById(s),mk=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return c};
+const calm=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer:fine)").matches,button=id("play"),hint=id("hint");
+let playing=!calm.matches,raf=0,last=0,lean=0,quality=1,slow=0,seen_=0;
+const PIECES={gate:{draw:gate,high:gateHeight,still:8.2,T:GATE_T},queue:{draw:queue,high:queueHeight,still:7.4,T:QUEUE_T},seats:{draw:seats,high:seatsHeight,still:4.95,T:SEATS_T}};
+// sharp on phones, and lighter on big laptop screens so it stays smooth
+const sharp=(w,h,cap)=>Math.max(.6,Math.min(devicePixelRatio||1,2,Math.sqrt(cap/(w*h))));
+const items=[],add=(cv,o)=>{const it=Object.assign({cv,cx:null,w:0,h:0,on:false,t:0,dirty:true,cap:3.4e6},o);if(!it.cx)it.cx=cv.getContext("2d");items.push(it);return it};
+
+// the opening: solid things on a hidden canvas, then the shader melts and colours it
+const heroEl=id("hero"),hero=Hero(mk);let scene=null,gl=null,trip=null;
+try{gl=heroEl.getContext("webgl",{alpha:false,antialias:false,depth:false,powerPreference:"high-performance"});if(gl)trip=Trip(gl)}catch(e){trip=null}
+if(gl&&!trip){const c=heroEl.cloneNode();heroEl.replaceWith(c)}
+const stage=id("hero");
+const top=add(stage,{cx:trip?{setTransform(){}}:null,still:8.1,cap:2.5e6,
+  ready(w,h,d){if(trip){if(!scene)scene=mk(1,1);scene.width=stage.width;scene.height=stage.height;scene.cx=scene.getContext("2d");scene.cx.setTransform(d,0,0,d,0,0)}hero.build(w,h,d);if(trip)trip.forget()},
+  paint(it){if(trip&&!gl.isContextLost())trip.render(hero.draw(scene.cx,it.t,true),scene,stage.width,stage.height);else if(!trip)hero.draw(it.cx,it.t)}});
+stage.addEventListener("webglcontextlost",e=>e.preventDefault());
+stage.addEventListener("webglcontextrestored",()=>{trip=Trip(gl);top.dirty=true;wake()});
+
+for(const cv of $("[data-piece]")){const n=cv.dataset.piece,P=PIECES[n];PIECES[n].it=add(cv,{S:{},T:P.T,still:P.still,high:P.high,paint:it=>{it.cx.clearRect(0,0,it.w,it.h);P.draw(it.cx,it.w,it.h,it.t,it.S)}})}
+for(const cv of $(".door")){const paints=cv.dataset.paint.split(",");add(cv,{door:true,p:-1,paint:it=>door(it.cx,it.w,it.h,Math.max(0,it.p),cv.dataset.from,cv.dataset.to,paints)})}
+function size(it,force){
+  const w=it.cv.clientWidth;if(!w)return;
+  if(it.high){const h=Math.round(it.high(w));if(it.cv.style.height!==h+"px")it.cv.style.height=h+"px"}
+  const h=it.cv.clientHeight;if(!force&&w===it.w&&Math.abs(h-it.h)<2)return;
+  const d=sharp(w,h,it.cap)*(it===top?quality:1);it.w=w;it.h=h;it.cv.width=Math.round(w*d);it.cv.height=Math.round(h*d);it.cx.setTransform(d,0,0,d,0,0);
+  if(it.ready)it.ready(w,h,d);it.dirty=true;wake();
+}
+function progress(it){const b=it.cv.getBoundingClientRect(),vh=innerHeight;return calm.matches&&!playing?.3:clamp((vh*.8-b.top)/(vh*.4+b.height))}
+let word="";
+function frame(now){
+  raf=0;const gap=now-last,dt=Math.min(.05,gap/1000||0);last=now;let again=false;
+  hero.lean+=(lean-hero.lean)*Math.min(1,dt*7);bend(dt);
+  for(const it of items){if(!it.on||!it.w)continue;
+    if(it.door){const p=progress(it);if(p!==it.p||it.dirty){it.p=p;it.paint(it);it.dirty=false}continue}
+    if(playing){again=true;const S=it.S;
+      if(!S)it.t+=dt;
+      else{const was=it.t%it.T;
+        if(!(S.caught&&S.caught.size&&!S.done&&was>9.2&&(S.wait=(S.wait||0)+dt)<9))it.t+=dt; // give people time to finish what they started
+        if(it.t%it.T<was)it.S=S.popped&&!S.done?{popped:S.popped}:{};
+        else{if(S.burst>=0)S.burst+=dt;if(S.popped)for(const k in S.popped)S.popped[k]+=dt}}}
+    if(playing||it.dirty){it.paint(it);it.dirty=false}}
+  // a slow device gets a slightly softer picture instead of a jerky one
+  if(playing&&top.on&&gap<200&&++seen_>30){slow+=gap>30?1:-1;slow=Math.max(0,slow);if(slow>45&&quality>.6){quality*=.8;slow=0;seen_=0;size(top,true)}}
+  if(playing&&top.w){const r=hero.rooms[hero.where(top.t)[1]],w=r&&r.R.words[0]==="LOOK"?"Six flags are hidden on this page":fine?"Click anywhere to throw one":"Tap anywhere to throw one";if(w!==word)hint.textContent=word=w}
+  if(again||hero.kal>0)wake();
+}
+function wake(){if(!raf&&!document.hidden)raf=requestAnimationFrame(frame)}
+const seen=new IntersectionObserver(es=>{for(const e of es){const it=items.find(i=>i.cv===e.target);it.on=e.isIntersecting;if(it.on){it.dirty=true;wake()}}},{rootMargin:"80px 0px"});
+const fit=new ResizeObserver(es=>{for(const e of es)size(items.find(i=>i.cv===e.target))});
+function show(){button.textContent=playing?"Pause":"Play";button.setAttribute("aria-label",playing?"Pause all motion":"Play all motion");word="";if(!playing)hint.textContent="Motion is paused";document.body.classList.toggle("still",!playing)}
+function rest(){for(const it of items)if(it.still){it.t=it.still;it.dirty=true}}
+if(!playing)rest();show();
+for(const it of items){size(it);seen.observe(it.cv);fit.observe(it.cv)}
+button.onclick=()=>{playing=!playing;last=performance.now();show();for(const it of items)it.dirty=true;wake()};
+calm.addEventListener&&calm.addEventListener("change",()=>{playing=!calm.matches;if(!playing)rest();show();for(const it of items)it.dirty=true;wake()});
+addEventListener("scroll",wake,{passive:true});
+document.addEventListener("visibilitychange",()=>{last=performance.now();wake()});
+document.fonts&&document.fonts.ready.then(()=>{for(const it of items)it.dirty=true;wake()});
+
+// ---- hidden things ----
+const FLAGS=["the_hole_is_the_way_in","five_fewer_to_fix","biggest_is_not_first","hang_up_on_them","full_stop_on_the_run","hold_on_tight"],TINT=[SUN,CORAL,MILK,BLUE,"#ff5fa8","#8b80ff"],got=new Set(),NUM=["none","one","two","three","four","five","all six"];
+const toast=id("toast");let hush=0;
+function found(i){
+  if(got.has(i))return;got.add(i);const li=id("flags").children[i];li.className="got";li.style.setProperty("--k",TINT[i]);li.textContent=`flag{${FLAGS[i]}}`;
+  id("count").textContent=got.size===6?"You've found all six. Go and look at the name again.":`You've found ${NUM[got.size]}.`;
+  toast.textContent="";const b=document.createElement("b"),s=document.createElement("span");b.textContent=`flag{${FLAGS[i]}}`;s.textContent=got.size===6?"That's all six. Something changed at the top.":`${got.size} of 6`;toast.append(b,s);
+  if(got.size===6){const go=document.createElement("button");go.type="button";go.textContent="Go to the top";go.onclick=()=>{toast.className="";wild=0;hero.kal=0;hero.warp=0;scrollTo({top:0,behavior:calm.matches?"auto":"smooth"});hero.seq=[2,0,1];hero.build(top.w,top.h,stage.width/top.w);if(trip)trip.forget();top.t=calm.matches&&!playing?6.4:0;top.dirty=true;wake()};toast.append(go)}
+  toast.className="up";clearTimeout(hush);if(got.size<6)hush=setTimeout(()=>toast.className="",4600);
+}
+const spot=(e,cv)=>{const b=cv.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
+const near=(S,x,y,min)=>{let best=null,d=1e9;(S.pos||[]).forEach((p,i)=>{if(!p)return;const k=Math.hypot(p.x-x,p.y-y)-(p.r||0);if(k<d){d=k;best=p.i===undefined?i:p.i}});return d<min?best:null};
+// 1: throw something through the hole in the name
+hero.onHole=t=>{top.t=t;found(0)};
+// 6: hold on to the name, or type the word that gives you everything
+let press=0,held=false,from=[0,0],wild=0,squeeze=0;
+function bend(dt){
+  if(wild>0)wild-=dt;const k=wild>0?1:0,go=Math.min(1,dt*2.6);hero.kal+=(k-hero.kal)*go;if(!k&&hero.kal<.004)hero.kal=0;
+  hero.turn+=dt*.35;hero.grav=k?-1:1;const w=wild>0?.6:squeeze;hero.warp+=(w-hero.warp)*Math.min(1,dt*4);
+}
+function letGo(){clearTimeout(press);press=0;squeeze=0}
+function wildly(){if(!playing)return;wild=9;letGo();found(5);wake()}
+stage.addEventListener("pointerdown",e=>{if(!playing||e.button)return;held=false;from=[e.clientX,e.clientY];squeeze=1;press=setTimeout(()=>{held=true;wildly()},1100)});
+stage.addEventListener("pointermove",e=>{if(press&&Math.hypot(e.clientX-from[0],e.clientY-from[1])>14)letGo();if(e.pointerType!=="mouse")return;const[x]=spot(e,stage);hero.hold=1;lean=-(x/top.w-.5)*2.4});
+for(const n of["pointerup","pointercancel","pointerleave"])stage.addEventListener(n,letGo);
+stage.addEventListener("contextmenu",e=>{if(!fine)e.preventDefault()});
+stage.addEventListener("click",e=>{if(held){held=false;return}if(!playing)return;const[x,y]=spot(e,stage);hero.toss(x,y,top.t);wake()});
+// 2: the five that still get past
+PIECES.gate.it.cv.addEventListener("click",e=>{const it=PIECES.gate.it,S=it.S,i=near(S,...spot(e,it.cv),16);if(i===null)return;(S.caught=S.caught||new Set()).add(i);if(S.caught.size===5&&!S.done){S.done=true;it.t=Math.floor(it.t/it.T)*it.T+7.4;found(1)}it.dirty=true;wake()});
+// 3: the one that looks worst
+PIECES.queue.it.cv.addEventListener("click",e=>{const it=PIECES.queue.it,S=it.S;if(S.burst>=0)return;const i=near(S,...spot(e,it.cv),8);if(i===0){S.burst=playing?0:9;found(2);it.dirty=true;wake()}});
+// 4: hang up on the requests that never finish
+PIECES.seats.it.cv.addEventListener("click",e=>{const it=PIECES.seats.it,S=it.S,i=near(S,...spot(e,it.cv),26);if(i===null)return;S.popped=S.popped||{};if(!(i in S.popped))S.popped[i]=playing?0:9;if(Object.keys(S.popped).length===7&&!S.done){S.done=true;it.t=Math.floor(it.t/it.T)*it.T+7.8;found(3)}it.dirty=true;wake()});
+// 5: the full stop
+id("stop").addEventListener("click",()=>{
+  const stop=id("stop"),end=id("end"),b=stop.getBoundingClientRect(),d=Math.max(12,b.width);stop.classList.add("gone");found(4);
+  const land=()=>{const e=end.getBoundingClientRect();return[e.right+scrollX+3,e.bottom+scrollY-10]};
+  const put=()=>{end.insertAdjacentHTML("afterend",'<i style="display:inline-block;width:6px;height:6px;border-radius:50%;background:#ffd62e;margin-left:3px"></i>')};
+  if(!playing){put();return}
+  const o=document.createElement("i");o.className="runner";o.style.cssText+=`width:${d}px;height:${d}px;background:${SUN}`;document.body.append(o);
+  const x0=b.left+scrollX,y0=b.top+scrollY,floors=$("section").map(e=>[e.getBoundingClientRect().bottom+scrollY,getComputedStyle(e).backgroundColor]);
+  const hue=[SUN,INK,SUN,INK,CORAL,SUN];let y=y0,v=-420,f=0,hit=0,was=performance.now();
+  const go=now=>{const dt=Math.min(.032,(now-was)/1000);was=now;const[ex,ey]=land();v=Math.min(2300,v+2600*dt);y+=v*dt;
+    if(f<floors.length&&y+d>=floors[f][0]&&v>0){if(hit<1){y=floors[f][0]-d;v=-Math.min(900,v*.5);hit++}else{f++;hit=0;o.style.background=hue[f]||SUN}}
+    if(y>=ey){o.remove();put();return}
+    const p=clamp((y-y0)/(ey-y0)),x=mix(x0,ex,p)+Math.sin(p*9)*Math.min(innerWidth*.22,260)*Math.sin(p*Math.PI),q=clamp(Math.abs(v)/2300);
+    o.style.transform=`translate(${clamp(x,4,innerWidth-d-6)}px,${y}px) scale(${1-q*.25},${1+q*.5})`;requestAnimationFrame(go)};
+  requestAnimationFrame(go);
+});
+let typed="";
+addEventListener("keydown",e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.key.length!==1)return;typed=(typed+e.key.toLowerCase()).slice(-8);
+  if(typed.endsWith("sudo")){scrollTo({top:0,behavior:"smooth"});wildly()}
+  if(typed.endsWith("nmap")&&playing){scrollTo({top:0,behavior:"smooth"});for(let i=0;i<34;i++)setTimeout(()=>hero.toss(top.w*(.05+Math.random()*.9),top.h*(.08+Math.random()*.84),top.t),i*45);wake()}});
+console.log("%cYou opened the console. Close it, then type sudo on the page. Then nmap.","font:700 15px sans-serif;color:#c92f7d");
+})();
+</script></body></html>
